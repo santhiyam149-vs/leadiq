@@ -1,0 +1,82 @@
+
+LEADIQ SYSTEM EVALUATION
+========================
+
+Evaluation dataset:
+- Total synthetic records: 2000
+- Training records: 1400
+- Validation records: 300
+- Testing records: 300
+- Selected evaluation cases: 20
+
+Model:
+- Name: Random Forest
+- Decision threshold: 0.41
+
+20-CASE EVALUATION RESULTS
+--------------------------
+Accuracy:  0.9000 (90.00%)
+Precision: 0.8182 (81.82%)
+Recall:    1.0000 (100.00%)
+F1 Score:  0.9000 (90.00%)
+
+Confusion Matrix:
+Rows = Actual (Not Joined, Joined)
+Columns = Predicted (Not Joined, Joined)
+
+[[9 2]
+ [0 9]]
+
+CASE RESULTS
+------------
+Correct predictions: 18 / 20
+Incorrect predictions: 2 / 20
+
+COST ESTIMATE
+-------------
+The prediction system uses a locally loaded Scikit-learn model.
+It does not call a paid LLM or external prediction API.
+
+External AI API cost per 100 requests: $0.
+
+This excludes the cost of hosting, server computing,
+electricity, and other infrastructure.
+
+SYNTHETIC DATA LIMITATIONS
+-------------------------
+The dataset is artificially generated using predefined assumptions.
+The model may learn these assumptions rather than real student behaviour.
+
+The reported performance is based on synthetic test data.
+It does not guarantee similar performance with real coaching institute data.
+
+REAL-WORLD IMPROVEMENTS
+----------------------
+With permission, anonymised historical enquiry data could be used.
+The model should then be retrained and evaluated on separate real records.
+
+Real-world evaluation should also check:
+- Missing and inconsistent records.
+- Changes in student behaviour over time.
+- Differences across courses and locations.
+- Prediction reliability and possible bias.
+
+Predictions should support staff decisions, not replace human judgement.
+
+API INPUT VALIDATION TESTS
+==========================
+
+The following API validation tests were performed using
+FastAPI Swagger UI.
+
+1. Missing required field (course): HTTP 422 - Passed
+2. Invalid course: HTTP 400 - Passed
+3. Zero response time: HTTP 422 - Passed
+4. Negative follow-ups: HTTP 422 - Passed
+5. Invalid source: HTTP 400 - Passed
+
+All five validation tests returned the expected status codes.
+
+Conclusion:
+The API correctly handles missing fields, invalid categories
+and invalid numeric inputs.
