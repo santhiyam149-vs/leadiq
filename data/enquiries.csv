@@ -1,0 +1,2001 @@
+enquiry_id,course,source,location,response_time_minutes,follow_ups,outcome
+1861,AI,Referral,Navi Mumbai,27,4,Joined
+354,Data Science,Referral,Other,243,6,Joined
+1334,Machine Learning,Instagram,Navi Mumbai,257,8,Not Joined
+906,Machine Learning,Instagram,Mumbai,461,0,Not Joined
+1290,Data Science,Instagram,Thane,532,5,Not Joined
+1274,Data Science,Walk-in,Pune,303,3,Joined
+939,Data Science,Referral,Pune,562,4,Not Joined
+1732,Full Stack,Referral,Navi Mumbai,391,8,Joined
+66,Web Development,Referral,Mumbai,21,2,Joined
+1324,Python,Walk-in,Other,394,3,Not Joined
+57,Data Science,Instagram,Pune,162,4,Not Joined
+1293,Full Stack,Instagram,Mumbai,578,6,Not Joined
+1119,Python,Instagram,Pune,180,3,Not Joined
+585,Full Stack,Walk-in,Thane,427,2,Not Joined
+375,Data Science,Walk-in,Navi Mumbai,184,3,Joined
+276,Web Development,Walk-in,Thane,340,8,Joined
+747,Python,Walk-in,Mumbai,386,4,Joined
+129,Data Science,Referral,Mumbai,437,6,Joined
+1647,Data Science,Instagram,Mumbai,281,2,Not Joined
+1853,Machine Learning,Walk-in,Nashik,43,5,Joined
+675,Web Development,Referral,Navi Mumbai,360,2,Not Joined
+1665,Machine Learning,Walk-in,Thane,48,5,Joined
+1982,AI,Referral,Mumbai,473,5,Joined
+1084,Machine Learning,Walk-in,Mumbai,181,2,Joined
+1923,Full Stack,Referral,Mumbai,546,0,Not Joined
+100,Data Science,Instagram,Mumbai,241,2,Not Joined
+1180,Web Development,Walk-in,Other,324,6,Not Joined
+965,Python,Referral,Navi Mumbai,157,4,Joined
+793,Web Development,Walk-in,Mumbai,569,4,Not Joined
+30,Data Science,Walk-in,Navi Mumbai,511,2,Not Joined
+629,Data Science,Instagram,Thane,472,4,Not Joined
+945,Python,Referral,Pune,143,4,Joined
+573,Python,Instagram,Mumbai,294,7,Not Joined
+908,Python,Instagram,Mumbai,524,6,Not Joined
+1081,AI,Walk-in,Mumbai,338,3,Joined
+451,AI,Instagram,Navi Mumbai,532,0,Not Joined
+1610,Web Development,Referral,Navi Mumbai,56,2,Joined
+1291,Python,Instagram,Mumbai,282,6,Not Joined
+1079,Python,Instagram,Navi Mumbai,600,8,Not Joined
+255,Data Science,Referral,Mumbai,599,5,Joined
+125,Python,Referral,Pune,90,8,Joined
+1928,Web Development,Walk-in,Thane,490,5,Not Joined
+252,Python,Referral,Mumbai,201,7,Joined
+586,Python,Walk-in,Other,593,4,Not Joined
+1569,Full Stack,Referral,Pune,209,0,Not Joined
+825,Web Development,Instagram,Navi Mumbai,509,6,Not Joined
+508,AI,Instagram,Mumbai,562,4,Not Joined
+890,Python,Referral,Thane,270,3,Joined
+71,AI,Referral,Navi Mumbai,206,4,Joined
+1609,Python,Referral,Navi Mumbai,537,5,Joined
+1533,AI,Instagram,Thane,387,1,Not Joined
+248,Machine Learning,Referral,Mumbai,368,8,Joined
+1451,Web Development,Instagram,Mumbai,564,4,Not Joined
+213,Full Stack,Instagram,Navi Mumbai,317,8,Not Joined
+910,Python,Instagram,Navi Mumbai,546,1,Not Joined
+1742,AI,Referral,Thane,516,6,Joined
+1245,AI,Walk-in,Thane,32,1,Joined
+1697,Data Science,Referral,Navi Mumbai,497,5,Joined
+1183,Full Stack,Instagram,Mumbai,515,4,Not Joined
+362,Full Stack,Instagram,Thane,181,1,Not Joined
+1474,Web Development,Walk-in,Thane,581,6,Not Joined
+679,Machine Learning,Instagram,Thane,159,1,Not Joined
+1622,Data Science,Instagram,Other,590,3,Not Joined
+1090,Python,Instagram,Mumbai,336,0,Not Joined
+1988,Web Development,Instagram,Other,489,5,Not Joined
+1848,Data Science,Walk-in,Thane,444,3,Not Joined
+988,Web Development,Walk-in,Thane,234,4,Joined
+1513,Machine Learning,Referral,Nashik,577,1,Not Joined
+112,Data Science,Instagram,Navi Mumbai,28,2,Not Joined
+1488,Full Stack,Instagram,Thane,577,0,Not Joined
+1454,Full Stack,Instagram,Navi Mumbai,401,4,Not Joined
+384,Machine Learning,Instagram,Thane,196,3,Not Joined
+1396,AI,Referral,Navi Mumbai,595,3,Not Joined
+1055,Machine Learning,Walk-in,Navi Mumbai,81,7,Joined
+756,AI,Instagram,Nashik,542,0,Not Joined
+325,Machine Learning,Referral,Pune,327,0,Not Joined
+1624,Machine Learning,Referral,Pune,27,1,Joined
+788,Web Development,Instagram,Other,538,7,Not Joined
+369,Data Science,Instagram,Mumbai,222,8,Joined
+1820,Python,Instagram,Navi Mumbai,29,7,Joined
+70,Machine Learning,Instagram,Pune,600,7,Not Joined
+858,Web Development,Instagram,Other,66,0,Not Joined
+1484,Data Science,Referral,Thane,6,6,Joined
+1556,Python,Walk-in,Thane,425,2,Not Joined
+1692,Web Development,Walk-in,Mumbai,124,5,Joined
+1475,Python,Referral,Mumbai,272,6,Joined
+1799,Data Science,Instagram,Other,500,0,Not Joined
+479,Machine Learning,Instagram,Thane,214,7,Joined
+282,Python,Instagram,Thane,288,7,Not Joined
+1648,AI,Instagram,Thane,233,4,Not Joined
+1557,Full Stack,Instagram,Mumbai,326,0,Not Joined
+1730,Full Stack,Walk-in,Other,532,7,Not Joined
+211,Web Development,Referral,Mumbai,278,5,Joined
+298,Python,Instagram,Mumbai,240,3,Not Joined
+1885,Data Science,Referral,Navi Mumbai,11,2,Joined
+1834,AI,Instagram,Navi Mumbai,164,5,Joined
+652,Web Development,Instagram,Thane,293,3,Not Joined
+1234,Data Science,Instagram,Navi Mumbai,196,7,Joined
+1503,Data Science,Referral,Mumbai,152,3,Joined
+1932,Full Stack,Instagram,Navi Mumbai,151,4,Joined
+917,Python,Walk-in,Navi Mumbai,360,5,Joined
+994,Full Stack,Instagram,Thane,334,6,Not Joined
+430,Data Science,Referral,Pune,113,5,Joined
+1371,Machine Learning,Instagram,Navi Mumbai,554,0,Not Joined
+240,Data Science,Instagram,Navi Mumbai,96,2,Not Joined
+880,Python,Instagram,Pune,321,7,Not Joined
+621,Data Science,Referral,Nashik,513,7,Joined
+257,Machine Learning,Walk-in,Other,384,8,Not Joined
+612,AI,Instagram,Mumbai,485,1,Not Joined
+545,Full Stack,Instagram,Navi Mumbai,400,2,Not Joined
+772,AI,Instagram,Navi Mumbai,435,4,Not Joined
+1420,Machine Learning,Instagram,Navi Mumbai,95,4,Joined
+1042,AI,Referral,Thane,512,4,Joined
+1790,Web Development,Referral,Mumbai,596,5,Not Joined
+760,AI,Instagram,Other,501,7,Not Joined
+383,Full Stack,Referral,Thane,97,0,Joined
+1104,Machine Learning,Instagram,Navi Mumbai,568,0,Not Joined
+974,Python,Walk-in,Thane,430,0,Not Joined
+353,Full Stack,Walk-in,Navi Mumbai,280,3,Joined
+1606,Web Development,Instagram,Thane,561,0,Not Joined
+1826,Web Development,Instagram,Navi Mumbai,150,4,Not Joined
+1037,Python,Instagram,Thane,51,0,Not Joined
+1108,AI,Instagram,Mumbai,24,0,Not Joined
+495,Web Development,Walk-in,Thane,338,2,Not Joined
+394,AI,Instagram,Mumbai,461,1,Not Joined
+1547,AI,Instagram,Mumbai,126,4,Joined
+465,Machine Learning,Walk-in,Thane,400,6,Joined
+887,Full Stack,Walk-in,Navi Mumbai,549,8,Not Joined
+1194,Full Stack,Instagram,Other,151,2,Not Joined
+367,Machine Learning,Instagram,Mumbai,555,1,Not Joined
+1894,Python,Instagram,Mumbai,93,4,Not Joined
+1874,AI,Referral,Pune,127,4,Joined
+745,Python,Walk-in,Mumbai,86,3,Joined
+530,Machine Learning,Referral,Mumbai,208,5,Joined
+803,Full Stack,Referral,Other,52,1,Joined
+1224,Machine Learning,Instagram,Navi Mumbai,377,0,Not Joined
+1979,Machine Learning,Instagram,Navi Mumbai,460,6,Not Joined
+1906,Python,Instagram,Thane,214,6,Not Joined
+1700,Web Development,Instagram,Mumbai,313,3,Not Joined
+1545,Machine Learning,Referral,Thane,340,3,Joined
+1314,AI,Instagram,Other,87,8,Joined
+307,Web Development,Instagram,Navi Mumbai,261,5,Not Joined
+1667,Python,Referral,Thane,337,8,Joined
+863,Web Development,Referral,Mumbai,424,7,Joined
+1567,Full Stack,Walk-in,Thane,431,4,Not Joined
+531,AI,Walk-in,Mumbai,217,1,Joined
+655,Web Development,Referral,Navi Mumbai,381,5,Joined
+1260,Full Stack,Referral,Nashik,280,0,Not Joined
+234,Web Development,Referral,Other,107,6,Joined
+121,AI,Referral,Mumbai,512,5,Joined
+1698,Data Science,Walk-in,Navi Mumbai,290,0,Not Joined
+950,Full Stack,Referral,Pune,158,1,Joined
+618,Python,Instagram,Nashik,479,3,Not Joined
+1179,AI,Referral,Navi Mumbai,15,6,Joined
+308,Python,Walk-in,Thane,239,1,Not Joined
+136,Python,Referral,Mumbai,467,3,Not Joined
+555,Machine Learning,Instagram,Navi Mumbai,98,7,Joined
+1674,AI,Instagram,Navi Mumbai,329,1,Not Joined
+584,Python,Instagram,Pune,20,1,Not Joined
+1641,Web Development,Instagram,Thane,421,5,Not Joined
+671,Data Science,Walk-in,Navi Mumbai,206,8,Joined
+835,Web Development,Instagram,Navi Mumbai,205,6,Not Joined
+110,Data Science,Referral,Thane,446,6,Joined
+1165,Data Science,Instagram,Mumbai,421,5,Not Joined
+1960,AI,Instagram,Pune,74,1,Not Joined
+1465,Machine Learning,Instagram,Mumbai,387,3,Not Joined
+1729,AI,Instagram,Mumbai,110,3,Joined
+1243,AI,Walk-in,Navi Mumbai,589,6,Not Joined
+212,Full Stack,Referral,Thane,560,8,Joined
+1768,Web Development,Instagram,Mumbai,497,2,Not Joined
+1121,Machine Learning,Instagram,Navi Mumbai,135,4,Joined
+680,Machine Learning,Walk-in,Thane,190,2,Joined
+1951,Data Science,Instagram,Mumbai,227,1,Not Joined
+1839,Machine Learning,Referral,Thane,580,5,Joined
+412,Machine Learning,Instagram,Mumbai,144,3,Joined
+1325,Machine Learning,Referral,Mumbai,248,0,Joined
+783,Python,Referral,Thane,134,0,Joined
+1346,Web Development,Walk-in,Navi Mumbai,380,4,Not Joined
+875,Data Science,Referral,Mumbai,526,4,Joined
+1653,Python,Referral,Mumbai,126,6,Joined
+1279,Data Science,Instagram,Other,397,1,Not Joined
+786,Machine Learning,Instagram,Navi Mumbai,95,5,Joined
+1819,Full Stack,Referral,Other,391,4,Joined
+1199,AI,Instagram,Navi Mumbai,293,0,Not Joined
+808,Machine Learning,Instagram,Other,375,6,Not Joined
+713,Web Development,Instagram,Mumbai,234,3,Not Joined
+1991,AI,Instagram,Mumbai,183,4,Joined
+1660,Web Development,Referral,Thane,65,7,Joined
+1191,Data Science,Instagram,Navi Mumbai,447,3,Not Joined
+1226,Full Stack,Referral,Mumbai,97,7,Joined
+603,Data Science,Walk-in,Other,577,0,Not Joined
+271,AI,Instagram,Thane,594,3,Not Joined
+1385,Full Stack,Instagram,Thane,27,1,Not Joined
+232,Web Development,Instagram,Thane,290,7,Not Joined
+50,Data Science,Instagram,Mumbai,437,5,Not Joined
+463,AI,Walk-in,Other,83,2,Joined
+1106,Data Science,Instagram,Mumbai,317,4,Not Joined
+856,Data Science,Walk-in,Mumbai,291,3,Joined
+694,Python,Instagram,Navi Mumbai,197,8,Not Joined
+1552,Full Stack,Instagram,Navi Mumbai,508,2,Not Joined
+1873,Web Development,Instagram,Thane,182,5,Not Joined
+527,Web Development,Instagram,Thane,493,4,Not Joined
+174,Python,Referral,Navi Mumbai,73,7,Joined
+721,Machine Learning,Referral,Navi Mumbai,426,0,Not Joined
+415,Full Stack,Walk-in,Navi Mumbai,274,3,Joined
+238,Data Science,Instagram,Pune,297,2,Not Joined
+1473,Machine Learning,Walk-in,Mumbai,60,2,Joined
+1336,Full Stack,Walk-in,Other,303,7,Joined
+1064,Web Development,Walk-in,Navi Mumbai,372,7,Joined
+24,Python,Instagram,Pune,260,4,Not Joined
+1767,AI,Walk-in,Mumbai,425,0,Not Joined
+64,Python,Instagram,Mumbai,534,6,Not Joined
+290,Full Stack,Instagram,Pune,436,6,Not Joined
+189,Web Development,Referral,Thane,16,6,Joined
+702,Data Science,Referral,Mumbai,296,2,Joined
+1815,Data Science,Instagram,Mumbai,343,1,Not Joined
+1138,Web Development,Walk-in,Mumbai,380,0,Not Joined
+355,Data Science,Walk-in,Navi Mumbai,306,1,Not Joined
+417,Python,Instagram,Navi Mumbai,89,1,Not Joined
+1246,Full Stack,Instagram,Thane,581,3,Not Joined
+931,Data Science,Walk-in,Navi Mumbai,5,5,Joined
+197,AI,Instagram,Mumbai,162,7,Joined
+580,Python,Walk-in,Thane,79,6,Joined
+1135,Full Stack,Instagram,Other,587,1,Not Joined
+1814,Data Science,Walk-in,Mumbai,596,2,Not Joined
+1935,Full Stack,Instagram,Navi Mumbai,147,8,Joined
+434,Data Science,Instagram,Other,396,7,Not Joined
+101,Data Science,Referral,Thane,30,1,Joined
+1655,Data Science,Instagram,Mumbai,298,4,Not Joined
+395,Python,Referral,Other,237,5,Joined
+1939,Web Development,Instagram,Mumbai,485,3,Not Joined
+221,Full Stack,Walk-in,Navi Mumbai,470,3,Not Joined
+1676,Python,Instagram,Mumbai,35,4,Joined
+1498,Web Development,Referral,Nashik,174,7,Joined
+1785,Full Stack,Referral,Mumbai,486,8,Joined
+345,Python,Referral,Thane,448,4,Not Joined
+1028,AI,Walk-in,Mumbai,232,6,Joined
+889,Data Science,Referral,Mumbai,321,5,Joined
+1351,Machine Learning,Instagram,Thane,584,4,Not Joined
+553,Full Stack,Referral,Mumbai,238,7,Joined
+744,Web Development,Instagram,Other,408,2,Not Joined
+1542,Data Science,Referral,Thane,553,7,Joined
+539,Web Development,Referral,Mumbai,307,5,Joined
+907,AI,Referral,Other,526,0,Not Joined
+1395,Python,Referral,Thane,51,8,Joined
+116,Machine Learning,Instagram,Navi Mumbai,191,7,Joined
+830,Web Development,Instagram,Navi Mumbai,406,1,Not Joined
+1938,AI,Instagram,Mumbai,168,6,Joined
+809,Web Development,Instagram,Mumbai,553,0,Not Joined
+1311,Data Science,Walk-in,Navi Mumbai,369,5,Joined
+1005,AI,Walk-in,Nashik,335,0,Not Joined
+306,Machine Learning,Instagram,Mumbai,159,6,Joined
+1101,Data Science,Instagram,Navi Mumbai,250,3,Not Joined
+480,Web Development,Referral,Thane,396,0,Not Joined
+1424,Data Science,Instagram,Navi Mumbai,69,6,Joined
+1076,Web Development,Referral,Navi Mumbai,268,6,Joined
+571,Web Development,Instagram,Navi Mumbai,357,3,Not Joined
+619,AI,Referral,Navi Mumbai,405,6,Joined
+1898,Data Science,Referral,Navi Mumbai,297,7,Joined
+1266,Data Science,Instagram,Navi Mumbai,270,8,Not Joined
+79,Python,Referral,Pune,596,6,Not Joined
+1912,Machine Learning,Instagram,Other,161,5,Not Joined
+33,Data Science,Instagram,Mumbai,218,7,Joined
+1538,Full Stack,Instagram,Nashik,410,7,Not Joined
+1034,Data Science,Instagram,Thane,57,5,Joined
+1563,AI,Instagram,Mumbai,383,1,Not Joined
+352,Machine Learning,Referral,Thane,69,0,Joined
+164,Web Development,Referral,Navi Mumbai,175,2,Joined
+204,Machine Learning,Instagram,Other,233,5,Not Joined
+1054,AI,Instagram,Mumbai,92,0,Not Joined
+1365,AI,Referral,Navi Mumbai,261,5,Joined
+1967,Data Science,Instagram,Other,300,1,Not Joined
+496,Python,Instagram,Thane,43,0,Not Joined
+1625,Data Science,Instagram,Mumbai,133,5,Joined
+1966,Full Stack,Referral,Nashik,261,4,Joined
+1963,AI,Instagram,Navi Mumbai,310,4,Not Joined
+611,Data Science,Referral,Navi Mumbai,143,1,Joined
+433,Full Stack,Referral,Navi Mumbai,386,5,Joined
+1492,Python,Walk-in,Pune,559,6,Not Joined
+219,Full Stack,Referral,Thane,383,2,Not Joined
+1931,Full Stack,Referral,Mumbai,334,5,Joined
+1466,Data Science,Walk-in,Navi Mumbai,162,8,Joined
+631,AI,Walk-in,Mumbai,274,7,Joined
+1382,Python,Instagram,Navi Mumbai,291,3,Not Joined
+1302,Machine Learning,Referral,Mumbai,369,6,Joined
+60,Python,Walk-in,Other,593,4,Not Joined
+299,Full Stack,Instagram,Navi Mumbai,187,8,Not Joined
+1711,Data Science,Instagram,Mumbai,516,1,Not Joined
+74,AI,Referral,Thane,404,6,Joined
+163,Full Stack,Instagram,Navi Mumbai,25,0,Not Joined
+1275,Web Development,Referral,Navi Mumbai,467,6,Joined
+1594,Data Science,Walk-in,Other,138,0,Not Joined
+1434,Full Stack,Instagram,Mumbai,244,8,Not Joined
+1613,Web Development,Instagram,Pune,71,8,Joined
+592,Full Stack,Referral,Mumbai,301,4,Joined
+317,Web Development,Instagram,Thane,91,6,Joined
+46,Full Stack,Walk-in,Navi Mumbai,231,2,Not Joined
+1720,Python,Instagram,Mumbai,222,7,Not Joined
+1832,Full Stack,Referral,Navi Mumbai,372,8,Joined
+428,Machine Learning,Referral,Mumbai,583,5,Joined
+582,Machine Learning,Referral,Navi Mumbai,200,6,Joined
+77,AI,Instagram,Navi Mumbai,226,1,Not Joined
+1917,Machine Learning,Walk-in,Other,583,1,Not Joined
+1415,Web Development,Referral,Mumbai,221,1,Joined
+781,Full Stack,Instagram,Mumbai,257,7,Not Joined
+1920,Web Development,Referral,Thane,19,2,Joined
+1174,Python,Instagram,Mumbai,233,4,Not Joined
+1320,Data Science,Referral,Thane,595,5,Not Joined
+938,Machine Learning,Walk-in,Thane,334,4,Joined
+31,Full Stack,Instagram,Thane,531,1,Not Joined
+1092,Full Stack,Referral,Mumbai,259,2,Joined
+1616,Full Stack,Instagram,Pune,72,3,Not Joined
+1230,Web Development,Instagram,Thane,579,3,Not Joined
+975,Data Science,Instagram,Mumbai,27,4,Joined
+1085,Machine Learning,Walk-in,Mumbai,67,8,Joined
+515,Data Science,Walk-in,Thane,162,6,Joined
+1551,Machine Learning,Referral,Mumbai,67,3,Joined
+1568,Data Science,Walk-in,Thane,174,8,Joined
+1811,Full Stack,Walk-in,Mumbai,522,0,Not Joined
+1574,Machine Learning,Referral,Thane,11,8,Joined
+45,Python,Referral,Navi Mumbai,532,3,Not Joined
+1687,Machine Learning,Referral,Navi Mumbai,437,4,Joined
+169,Data Science,Walk-in,Navi Mumbai,153,2,Joined
+304,Full Stack,Instagram,Thane,108,3,Not Joined
+991,AI,Instagram,Other,160,7,Joined
+556,Web Development,Referral,Thane,331,6,Joined
+1925,AI,Referral,Mumbai,335,3,Joined
+608,Python,Instagram,Mumbai,534,2,Not Joined
+1619,Full Stack,Referral,Thane,55,7,Joined
+758,Web Development,Referral,Pune,426,6,Joined
+439,AI,Walk-in,Other,242,7,Joined
+583,Web Development,Walk-in,Pune,33,5,Joined
+1519,Python,Instagram,Mumbai,223,8,Not Joined
+528,Python,Referral,Other,294,4,Joined
+343,Data Science,Instagram,Pune,378,3,Not Joined
+1737,Web Development,Walk-in,Thane,25,8,Joined
+368,Machine Learning,Walk-in,Navi Mumbai,57,3,Joined
+186,Full Stack,Referral,Thane,218,6,Joined
+1117,Data Science,Walk-in,Navi Mumbai,276,8,Joined
+1755,Machine Learning,Instagram,Other,330,7,Not Joined
+1426,Machine Learning,Walk-in,Thane,161,6,Joined
+301,Data Science,Referral,Mumbai,10,2,Joined
+1904,Data Science,Instagram,Navi Mumbai,204,5,Joined
+833,Data Science,Instagram,Thane,574,4,Not Joined
+544,Full Stack,Walk-in,Mumbai,516,4,Not Joined
+1601,Data Science,Instagram,Mumbai,220,5,Not Joined
+351,Web Development,Walk-in,Pune,125,0,Not Joined
+1933,Full Stack,Walk-in,Mumbai,263,1,Not Joined
+1511,AI,Instagram,Mumbai,386,7,Not Joined
+979,Web Development,Walk-in,Mumbai,589,8,Not Joined
+176,Data Science,Referral,Other,525,2,Not Joined
+483,Web Development,Referral,Thane,419,0,Not Joined
+1413,Python,Instagram,Thane,64,7,Joined
+1611,Machine Learning,Walk-in,Mumbai,342,5,Joined
+124,Data Science,Instagram,Other,186,3,Not Joined
+600,Data Science,Instagram,Mumbai,328,8,Not Joined
+1795,Data Science,Instagram,Navi Mumbai,431,2,Not Joined
+1746,Web Development,Instagram,Thane,472,5,Not Joined
+1379,Python,Instagram,Pune,265,2,Not Joined
+1186,Machine Learning,Walk-in,Other,356,3,Not Joined
+486,Machine Learning,Referral,Thane,586,1,Not Joined
+332,AI,Instagram,Mumbai,306,0,Not Joined
+789,Web Development,Referral,Navi Mumbai,114,3,Joined
+195,Python,Instagram,Thane,160,1,Not Joined
+638,Python,Referral,Thane,417,7,Joined
+472,Machine Learning,Referral,Other,120,4,Joined
+1714,Web Development,Walk-in,Other,293,0,Not Joined
+323,Full Stack,Walk-in,Thane,600,4,Not Joined
+1197,Machine Learning,Referral,Thane,438,4,Joined
+267,Full Stack,Walk-in,Thane,214,3,Joined
+1544,Python,Instagram,Pune,340,4,Not Joined
+1804,Python,Referral,Pune,277,4,Joined
+68,AI,Instagram,Other,330,0,Not Joined
+1738,Data Science,Referral,Mumbai,207,4,Joined
+1593,Data Science,Walk-in,Mumbai,478,8,Not Joined
+1564,Python,Instagram,Mumbai,6,8,Joined
+481,Full Stack,Instagram,Mumbai,100,7,Joined
+1757,Machine Learning,Instagram,Thane,93,1,Not Joined
+1913,Machine Learning,Instagram,Thane,265,0,Not Joined
+1441,Machine Learning,Instagram,Navi Mumbai,389,6,Not Joined
+1461,Python,Instagram,Pune,465,7,Not Joined
+888,Python,Instagram,Thane,358,8,Not Joined
+423,Data Science,Referral,Thane,375,3,Joined
+1675,AI,Walk-in,Other,84,0,Not Joined
+1450,Full Stack,Instagram,Mumbai,68,0,Not Joined
+765,Data Science,Instagram,Navi Mumbai,570,0,Not Joined
+520,Data Science,Walk-in,Mumbai,223,5,Joined
+1432,Web Development,Referral,Mumbai,341,1,Not Joined
+614,Data Science,Walk-in,Mumbai,337,6,Joined
+1531,Python,Instagram,Navi Mumbai,116,0,Not Joined
+1783,Web Development,Instagram,Thane,170,4,Not Joined
+1659,Python,Walk-in,Other,453,3,Not Joined
+454,Machine Learning,Instagram,Pune,535,6,Not Joined
+731,Data Science,Walk-in,Mumbai,399,3,Not Joined
+535,AI,Walk-in,Thane,185,1,Joined
+966,Python,Walk-in,Mumbai,108,3,Joined
+1285,Python,Instagram,Navi Mumbai,172,0,Not Joined
+1740,Web Development,Walk-in,Navi Mumbai,420,2,Not Joined
+262,Machine Learning,Walk-in,Nashik,407,8,Not Joined
+536,Machine Learning,Referral,Thane,503,7,Joined
+969,Full Stack,Referral,Other,572,0,Not Joined
+241,Machine Learning,Referral,Thane,194,4,Joined
+820,Python,Instagram,Mumbai,582,0,Not Joined
+693,Web Development,Instagram,Navi Mumbai,110,5,Joined
+421,AI,Instagram,Mumbai,393,4,Not Joined
+1086,Web Development,Walk-in,Navi Mumbai,565,2,Not Joined
+1999,Data Science,Walk-in,Navi Mumbai,592,7,Not Joined
+366,Python,Instagram,Thane,168,8,Joined
+1023,Machine Learning,Walk-in,Other,140,0,Not Joined
+1241,Machine Learning,Instagram,Other,301,6,Not Joined
+589,Data Science,Instagram,Thane,535,3,Not Joined
+737,Python,Referral,Navi Mumbai,152,0,Joined
+1762,AI,Walk-in,Other,91,7,Joined
+942,Full Stack,Walk-in,Navi Mumbai,151,2,Joined
+72,Data Science,Walk-in,Thane,348,1,Not Joined
+1408,AI,Referral,Navi Mumbai,128,2,Joined
+260,Data Science,Instagram,Navi Mumbai,370,1,Not Joined
+52,AI,Instagram,Thane,405,6,Not Joined
+199,Machine Learning,Walk-in,Navi Mumbai,330,3,Not Joined
+1789,Data Science,Instagram,Other,14,8,Joined
+651,Data Science,Instagram,Mumbai,145,4,Not Joined
+333,Data Science,Walk-in,Navi Mumbai,42,2,Joined
+1360,Full Stack,Walk-in,Navi Mumbai,93,3,Joined
+594,Python,Walk-in,Navi Mumbai,577,7,Not Joined
+1392,Data Science,Referral,Thane,329,3,Joined
+1801,Machine Learning,Instagram,Mumbai,269,0,Not Joined
+1315,Web Development,Instagram,Navi Mumbai,229,8,Not Joined
+1112,Python,Instagram,Nashik,347,5,Not Joined
+1007,Full Stack,Referral,Pune,289,4,Joined
+1327,Data Science,Referral,Mumbai,472,3,Not Joined
+427,Web Development,Instagram,Mumbai,484,8,Not Joined
+1559,AI,Instagram,Mumbai,465,8,Not Joined
+1294,Full Stack,Walk-in,Mumbai,470,2,Not Joined
+591,Data Science,Referral,Thane,233,4,Joined
+1958,Web Development,Instagram,Navi Mumbai,283,0,Not Joined
+1977,Python,Instagram,Mumbai,192,1,Not Joined
+1133,Data Science,Referral,Mumbai,573,3,Not Joined
+986,Web Development,Referral,Mumbai,301,5,Joined
+399,AI,Walk-in,Mumbai,379,2,Not Joined
+1512,AI,Instagram,Other,480,4,Not Joined
+437,Data Science,Instagram,Navi Mumbai,341,1,Not Joined
+193,Machine Learning,Walk-in,Navi Mumbai,484,2,Not Joined
+1436,Data Science,Instagram,Thane,145,0,Not Joined
+615,Machine Learning,Instagram,Mumbai,344,2,Not Joined
+1494,Data Science,Referral,Mumbai,566,0,Not Joined
+577,Data Science,Referral,Navi Mumbai,363,1,Not Joined
+987,Full Stack,Instagram,Thane,116,2,Not Joined
+1433,Web Development,Referral,Thane,572,5,Not Joined
+707,Python,Instagram,Pune,318,7,Not Joined
+1259,Data Science,Instagram,Navi Mumbai,58,7,Joined
+142,Python,Walk-in,Mumbai,248,5,Joined
+1358,Web Development,Instagram,Other,327,0,Not Joined
+3,AI,Referral,Pune,564,0,Not Joined
+1222,Data Science,Instagram,Navi Mumbai,584,0,Not Joined
+1870,AI,Instagram,Thane,205,3,Not Joined
+1623,Full Stack,Instagram,Pune,188,4,Not Joined
+340,Data Science,Instagram,Mumbai,277,6,Not Joined
+1770,Python,Instagram,Other,177,6,Not Joined
+1537,Data Science,Instagram,Mumbai,490,2,Not Joined
+484,Full Stack,Instagram,Thane,398,5,Not Joined
+266,AI,Walk-in,Navi Mumbai,119,2,Joined
+377,AI,Instagram,Navi Mumbai,239,5,Not Joined
+742,Python,Instagram,Mumbai,328,7,Not Joined
+1014,Data Science,Instagram,Thane,35,3,Not Joined
+440,Data Science,Instagram,Mumbai,386,7,Not Joined
+272,AI,Instagram,Other,407,8,Not Joined
+185,Python,Walk-in,Mumbai,522,0,Not Joined
+940,Full Stack,Instagram,Pune,329,0,Not Joined
+245,Data Science,Referral,Navi Mumbai,57,8,Joined
+932,AI,Walk-in,Navi Mumbai,588,8,Not Joined
+446,Machine Learning,Instagram,Other,580,5,Not Joined
+597,Full Stack,Instagram,Thane,330,1,Not Joined
+818,Python,Instagram,Pune,332,5,Not Joined
+1273,AI,Walk-in,Mumbai,71,6,Joined
+1677,Data Science,Instagram,Thane,116,5,Joined
+487,Data Science,Instagram,Mumbai,137,4,Joined
+681,AI,Instagram,Mumbai,253,1,Not Joined
+416,Web Development,Referral,Navi Mumbai,337,2,Not Joined
+274,Machine Learning,Walk-in,Navi Mumbai,123,0,Joined
+1472,AI,Referral,Navi Mumbai,435,5,Joined
+1830,Python,Instagram,Navi Mumbai,429,1,Not Joined
+1455,Data Science,Referral,Thane,261,2,Joined
+251,Python,Instagram,Navi Mumbai,11,2,Not Joined
+414,Full Stack,Instagram,Thane,27,8,Joined
+1386,Python,Referral,Navi Mumbai,564,3,Not Joined
+1308,AI,Instagram,Navi Mumbai,167,4,Joined
+716,Machine Learning,Instagram,Navi Mumbai,202,4,Not Joined
+311,Web Development,Walk-in,Mumbai,514,8,Not Joined
+927,Python,Referral,Navi Mumbai,134,4,Joined
+382,Full Stack,Referral,Mumbai,574,3,Not Joined
+1566,Web Development,Walk-in,Mumbai,76,2,Joined
+426,Web Development,Referral,Navi Mumbai,426,3,Not Joined
+1875,AI,Instagram,Navi Mumbai,346,7,Not Joined
+533,Machine Learning,Instagram,Mumbai,327,0,Not Joined
+753,Full Stack,Instagram,Thane,465,1,Not Joined
+766,Full Stack,Referral,Other,299,7,Joined
+1357,Machine Learning,Walk-in,Mumbai,413,0,Not Joined
+409,Machine Learning,Referral,Navi Mumbai,467,4,Joined
+1615,Python,Instagram,Navi Mumbai,236,2,Not Joined
+695,Data Science,Referral,Navi Mumbai,320,2,Joined
+1739,Python,Referral,Mumbai,421,5,Joined
+549,Web Development,Instagram,Thane,297,1,Not Joined
+937,Data Science,Referral,Other,524,6,Not Joined
+1390,Web Development,Walk-in,Nashik,554,6,Not Joined
+1608,AI,Instagram,Nashik,537,3,Not Joined
+1940,Data Science,Instagram,Mumbai,88,2,Not Joined
+1482,Data Science,Walk-in,Mumbai,417,4,Not Joined
+183,Machine Learning,Instagram,Thane,99,3,Joined
+1941,Data Science,Referral,Navi Mumbai,81,0,Joined
+1161,AI,Instagram,Thane,55,2,Not Joined
+171,Full Stack,Walk-in,Mumbai,484,8,Not Joined
+293,AI,Instagram,Thane,226,5,Joined
+562,Python,Walk-in,Mumbai,451,6,Joined
+1457,Full Stack,Walk-in,Navi Mumbai,243,7,Joined
+1877,Full Stack,Instagram,Nashik,63,6,Joined
+1652,Python,Instagram,Thane,45,4,Joined
+850,Full Stack,Instagram,Mumbai,166,0,Not Joined
+273,Machine Learning,Instagram,Mumbai,43,1,Not Joined
+1550,Full Stack,Walk-in,Mumbai,574,4,Not Joined
+1035,Data Science,Instagram,Mumbai,114,5,Joined
+1744,Data Science,Instagram,Other,171,4,Not Joined
+372,Data Science,Referral,Navi Mumbai,60,0,Joined
+1670,AI,Instagram,Thane,59,3,Joined
+722,Data Science,Referral,Mumbai,61,3,Joined
+734,Web Development,Referral,Other,380,7,Joined
+778,AI,Instagram,Navi Mumbai,375,0,Not Joined
+519,Machine Learning,Walk-in,Mumbai,112,8,Joined
+335,Data Science,Instagram,Navi Mumbai,425,7,Not Joined
+846,Web Development,Instagram,Navi Mumbai,75,8,Joined
+1252,Web Development,Instagram,Other,435,5,Not Joined
+1053,Machine Learning,Instagram,Mumbai,279,3,Not Joined
+1924,Python,Instagram,Thane,363,0,Not Joined
+16,Data Science,Instagram,Mumbai,204,5,Joined
+708,AI,Instagram,Mumbai,188,4,Not Joined
+901,Python,Instagram,Mumbai,321,1,Not Joined
+1980,AI,Instagram,Thane,141,1,Not Joined
+1573,AI,Referral,Pune,279,3,Joined
+904,Full Stack,Instagram,Navi Mumbai,597,8,Not Joined
+466,Python,Instagram,Navi Mumbai,107,8,Joined
+1978,Web Development,Walk-in,Mumbai,90,0,Not Joined
+200,AI,Instagram,Thane,375,3,Not Joined
+1207,Full Stack,Referral,Pune,176,4,Joined
+1056,Python,Referral,Thane,81,4,Joined
+1132,Web Development,Referral,Navi Mumbai,325,3,Not Joined
+1380,Full Stack,Walk-in,Mumbai,203,6,Joined
+999,Machine Learning,Instagram,Pune,274,6,Not Joined
+728,AI,Instagram,Pune,88,8,Joined
+1772,AI,Referral,Thane,476,0,Not Joined
+1910,Data Science,Instagram,Mumbai,419,4,Not Joined
+1822,Data Science,Instagram,Navi Mumbai,329,1,Not Joined
+568,Web Development,Instagram,Mumbai,233,5,Not Joined
+44,Machine Learning,Instagram,Thane,315,0,Not Joined
+275,Web Development,Referral,Thane,339,7,Joined
+1097,Python,Referral,Pune,562,5,Not Joined
+102,Full Stack,Walk-in,Navi Mumbai,125,7,Joined
+1232,Python,Walk-in,Navi Mumbai,107,3,Joined
+1722,Data Science,Referral,Navi Mumbai,86,8,Joined
+1833,Full Stack,Referral,Pune,349,8,Joined
+108,AI,Referral,Mumbai,236,8,Joined
+1618,Full Stack,Referral,Mumbai,32,2,Joined
+498,Data Science,Referral,Mumbai,166,4,Joined
+1981,Data Science,Referral,Thane,340,0,Not Joined
+882,Full Stack,Referral,Navi Mumbai,347,6,Joined
+757,Full Stack,Instagram,Mumbai,340,2,Not Joined
+620,AI,Instagram,Nashik,443,8,Not Joined
+1107,Python,Walk-in,Navi Mumbai,70,8,Joined
+1936,AI,Walk-in,Thane,369,8,Joined
+810,Data Science,Walk-in,Nashik,491,8,Not Joined
+1038,AI,Referral,Other,98,5,Joined
+73,Data Science,Instagram,Thane,527,0,Not Joined
+1284,Data Science,Referral,Nashik,321,7,Joined
+1272,Machine Learning,Instagram,Mumbai,553,8,Not Joined
+1335,Machine Learning,Referral,Other,17,8,Joined
+1459,Python,Walk-in,Other,29,4,Joined
+482,Full Stack,Referral,Navi Mumbai,90,6,Joined
+1069,Python,Instagram,Other,156,8,Not Joined
+507,Machine Learning,Referral,Thane,27,7,Joined
+1238,Web Development,Referral,Thane,15,8,Joined
+1862,Full Stack,Walk-in,Navi Mumbai,241,3,Joined
+1990,AI,Referral,Pune,227,8,Joined
+1477,AI,Referral,Navi Mumbai,453,1,Not Joined
+1867,Data Science,Instagram,Thane,233,0,Not Joined
+1456,Machine Learning,Instagram,Mumbai,581,4,Not Joined
+312,Data Science,Referral,Other,556,4,Not Joined
+963,Python,Instagram,Mumbai,481,2,Not Joined
+406,Machine Learning,Walk-in,Thane,97,1,Joined
+1331,Full Stack,Walk-in,Mumbai,313,5,Joined
+1650,AI,Referral,Thane,217,1,Joined
+310,Python,Instagram,Pune,293,8,Not Joined
+227,Machine Learning,Instagram,Navi Mumbai,479,5,Not Joined
+1858,Web Development,Walk-in,Mumbai,562,0,Not Joined
+711,AI,Referral,Navi Mumbai,257,6,Joined
+1944,AI,Instagram,Nashik,594,8,Not Joined
+1384,Python,Instagram,Mumbai,486,8,Not Joined
+1786,Machine Learning,Instagram,Other,23,7,Joined
+149,Data Science,Instagram,Thane,417,4,Not Joined
+1555,Python,Instagram,Pune,431,7,Not Joined
+1957,Full Stack,Referral,Navi Mumbai,169,2,Joined
+926,Data Science,Referral,Mumbai,282,2,Joined
+943,Full Stack,Instagram,Pune,170,7,Not Joined
+837,Machine Learning,Referral,Navi Mumbai,551,4,Not Joined
+576,Machine Learning,Walk-in,Navi Mumbai,547,0,Not Joined
+558,Data Science,Instagram,Thane,15,7,Joined
+1236,Python,Instagram,Mumbai,384,3,Not Joined
+1361,Machine Learning,Referral,Thane,437,8,Joined
+1348,Python,Instagram,Mumbai,496,0,Not Joined
+1162,Data Science,Instagram,Mumbai,397,6,Not Joined
+1443,Full Stack,Instagram,Mumbai,209,6,Joined
+287,Web Development,Referral,Nashik,109,3,Joined
+1605,Data Science,Instagram,Mumbai,315,3,Not Joined
+1058,Web Development,Instagram,Mumbai,544,0,Not Joined
+599,Data Science,Instagram,Navi Mumbai,363,6,Not Joined
+933,Machine Learning,Instagram,Other,436,7,Not Joined
+1462,Full Stack,Instagram,Mumbai,575,7,Not Joined
+1638,Data Science,Instagram,Pune,193,2,Not Joined
+1588,Web Development,Referral,Navi Mumbai,498,5,Joined
+1041,Web Development,Instagram,Pune,440,7,Not Joined
+1231,Machine Learning,Walk-in,Thane,350,7,Joined
+807,Machine Learning,Referral,Mumbai,457,0,Not Joined
+905,Web Development,Walk-in,Other,499,3,Not Joined
+1680,Full Stack,Instagram,Mumbai,476,5,Not Joined
+1205,Web Development,Walk-in,Other,404,7,Not Joined
+768,Machine Learning,Instagram,Mumbai,289,7,Not Joined
+610,Full Stack,Instagram,Navi Mumbai,96,6,Joined
+1993,Full Stack,Referral,Navi Mumbai,454,5,Joined
+1565,AI,Instagram,Other,368,7,Not Joined
+1423,Data Science,Referral,Other,286,6,Joined
+1011,Python,Walk-in,Mumbai,274,5,Joined
+494,Data Science,Instagram,Pune,383,5,Not Joined
+1321,Python,Walk-in,Mumbai,594,5,Not Joined
+278,Full Stack,Walk-in,Navi Mumbai,78,7,Joined
+1847,Data Science,Referral,Mumbai,566,4,Joined
+359,Machine Learning,Walk-in,Thane,237,6,Joined
+1111,AI,Walk-in,Other,77,5,Joined
+237,Python,Referral,Mumbai,445,6,Joined
+552,Machine Learning,Instagram,Mumbai,541,0,Not Joined
+1868,Data Science,Walk-in,Mumbai,321,8,Joined
+1813,Python,Instagram,Pune,447,6,Not Joined
+209,Data Science,Instagram,Mumbai,28,7,Joined
+1387,AI,Instagram,Navi Mumbai,113,7,Joined
+1561,Python,Instagram,Navi Mumbai,193,0,Not Joined
+59,Data Science,Walk-in,Nashik,444,4,Not Joined
+632,Machine Learning,Walk-in,Navi Mumbai,60,6,Joined
+1962,Web Development,Instagram,Other,369,1,Not Joined
+1860,AI,Referral,Thane,201,1,Joined
+1817,Python,Instagram,Mumbai,449,5,Not Joined
+364,Web Development,Instagram,Navi Mumbai,15,6,Joined
+506,Data Science,Instagram,Mumbai,322,6,Not Joined
+1166,AI,Instagram,Other,424,7,Not Joined
+1122,Machine Learning,Instagram,Other,106,2,Not Joined
+1630,Web Development,Walk-in,Mumbai,575,4,Not Joined
+1217,Data Science,Instagram,Navi Mumbai,78,1,Not Joined
+1152,AI,Instagram,Mumbai,473,1,Not Joined
+1125,Full Stack,Walk-in,Other,499,4,Not Joined
+1595,AI,Instagram,Navi Mumbai,566,2,Not Joined
+119,Machine Learning,Instagram,Mumbai,41,7,Joined
+1250,Full Stack,Walk-in,Navi Mumbai,233,7,Joined
+1994,Data Science,Instagram,Navi Mumbai,496,7,Not Joined
+523,Machine Learning,Instagram,Nashik,181,7,Not Joined
+514,Machine Learning,Walk-in,Thane,132,1,Joined
+82,Full Stack,Instagram,Mumbai,20,2,Joined
+916,Web Development,Walk-in,Other,136,2,Joined
+1019,Machine Learning,Instagram,Thane,418,6,Not Joined
+381,Data Science,Referral,Mumbai,444,2,Not Joined
+1030,AI,Walk-in,Mumbai,525,3,Not Joined
+1689,Full Stack,Instagram,Mumbai,471,7,Not Joined
+85,Python,Walk-in,Mumbai,25,3,Joined
+1678,Web Development,Instagram,Mumbai,562,8,Not Joined
+330,Python,Instagram,Pune,239,8,Not Joined
+7,Data Science,Instagram,Navi Mumbai,265,5,Not Joined
+746,Machine Learning,Referral,Mumbai,290,3,Joined
+1554,Machine Learning,Walk-in,Thane,432,2,Not Joined
+915,Full Stack,Instagram,Mumbai,297,2,Not Joined
+874,Web Development,Instagram,Mumbai,545,8,Not Joined
+452,Full Stack,Referral,Thane,149,8,Joined
+491,Web Development,Instagram,Mumbai,50,7,Joined
+1481,AI,Instagram,Pune,320,5,Not Joined
+288,Web Development,Instagram,Thane,470,2,Not Joined
+949,Machine Learning,Instagram,Pune,358,2,Not Joined
+1986,Data Science,Referral,Mumbai,76,2,Joined
+1369,Data Science,Instagram,Pune,275,2,Not Joined
+1147,AI,Referral,Thane,126,3,Joined
+706,Machine Learning,Referral,Navi Mumbai,429,7,Joined
+1727,Web Development,Instagram,Mumbai,119,1,Not Joined
+1702,Web Development,Walk-in,Navi Mumbai,117,4,Joined
+1629,Data Science,Referral,Navi Mumbai,483,1,Not Joined
+1600,Machine Learning,Walk-in,Thane,168,2,Joined
+1539,Data Science,Walk-in,Navi Mumbai,121,0,Not Joined
+1406,Web Development,Referral,Nashik,559,1,Not Joined
+1651,Data Science,Referral,Thane,286,7,Joined
+328,Full Stack,Instagram,Other,282,8,Not Joined
+443,Python,Referral,Mumbai,512,2,Not Joined
+775,AI,Walk-in,Navi Mumbai,430,2,Not Joined
+1088,Data Science,Instagram,Mumbai,250,4,Not Joined
+1221,Machine Learning,Walk-in,Mumbai,539,6,Not Joined
+1636,Python,Instagram,Mumbai,421,3,Not Joined
+178,Python,Walk-in,Pune,423,6,Not Joined
+1323,Machine Learning,Referral,Navi Mumbai,386,0,Not Joined
+705,Data Science,Referral,Navi Mumbai,150,5,Joined
+87,AI,Instagram,Mumbai,292,3,Not Joined
+1884,AI,Instagram,Other,258,1,Not Joined
+1948,Data Science,Walk-in,Mumbai,343,3,Joined
+458,Web Development,Walk-in,Mumbai,554,2,Not Joined
+1829,AI,Referral,Navi Mumbai,42,4,Joined
+55,Full Stack,Referral,Pune,190,0,Not Joined
+1502,Web Development,Referral,Mumbai,251,0,Not Joined
+644,Python,Walk-in,Mumbai,357,6,Joined
+678,Python,Instagram,Other,27,8,Joined
+222,Full Stack,Walk-in,Thane,284,2,Not Joined
+114,AI,Referral,Mumbai,506,1,Not Joined
+983,Data Science,Walk-in,Thane,420,1,Not Joined
+1229,Machine Learning,Instagram,Mumbai,388,8,Not Joined
+1000,Web Development,Referral,Thane,554,1,Not Joined
+175,Full Stack,Instagram,Nashik,264,5,Not Joined
+782,Web Development,Referral,Mumbai,110,5,Joined
+590,Data Science,Walk-in,Thane,81,7,Joined
+1560,Machine Learning,Instagram,Thane,463,5,Not Joined
+19,Web Development,Instagram,Mumbai,512,8,Not Joined
+424,Web Development,Instagram,Thane,103,5,Joined
+1344,AI,Instagram,Mumbai,160,3,Not Joined
+286,Data Science,Instagram,Thane,26,0,Not Joined
+1584,Web Development,Referral,Thane,421,0,Not Joined
+429,Python,Instagram,Mumbai,66,2,Not Joined
+1510,AI,Instagram,Navi Mumbai,208,1,Not Joined
+1319,Data Science,Referral,Mumbai,196,6,Joined
+670,Python,Instagram,Thane,207,5,Not Joined
+32,Data Science,Walk-in,Mumbai,329,5,Joined
+941,Python,Instagram,Navi Mumbai,118,1,Not Joined
+723,Data Science,Referral,Mumbai,566,2,Not Joined
+995,Python,Instagram,Mumbai,443,6,Not Joined
+215,AI,Walk-in,Thane,384,0,Not Joined
+814,Machine Learning,Instagram,Navi Mumbai,341,5,Not Joined
+327,Full Stack,Referral,Mumbai,306,5,Joined
+561,AI,Referral,Thane,39,2,Joined
+1113,Python,Walk-in,Thane,137,6,Joined
+701,Web Development,Walk-in,Mumbai,459,3,Not Joined
+1579,Full Stack,Walk-in,Other,207,0,Not Joined
+1190,AI,Referral,Mumbai,285,1,Joined
+342,Web Development,Instagram,Mumbai,312,3,Not Joined
+630,Python,Instagram,Navi Mumbai,165,3,Not Joined
+148,Web Development,Instagram,Navi Mumbai,127,1,Not Joined
+1310,AI,Instagram,Nashik,514,6,Not Joined
+361,Python,Instagram,Mumbai,16,5,Joined
+84,Data Science,Referral,Thane,528,8,Joined
+49,Web Development,Walk-in,Nashik,83,2,Joined
+469,Python,Instagram,Other,522,7,Not Joined
+156,Python,Instagram,Mumbai,487,2,Not Joined
+773,Data Science,Referral,Mumbai,558,4,Not Joined
+1240,Data Science,Walk-in,Navi Mumbai,19,0,Joined
+1201,AI,Walk-in,Navi Mumbai,18,6,Joined
+1403,Data Science,Referral,Other,50,4,Joined
+1203,Data Science,Instagram,Thane,350,8,Not Joined
+1631,AI,Referral,Pune,496,4,Joined
+501,Full Stack,Referral,Thane,165,0,Joined
+1765,Data Science,Instagram,Nashik,444,1,Not Joined
+180,Data Science,Walk-in,Navi Mumbai,247,0,Not Joined
+1048,Data Science,Instagram,Navi Mumbai,81,7,Joined
+1756,AI,Instagram,Navi Mumbai,533,2,Not Joined
+951,Full Stack,Referral,Navi Mumbai,205,3,Joined
+1317,Web Development,Instagram,Mumbai,122,4,Not Joined
+1620,AI,Instagram,Mumbai,264,7,Not Joined
+529,Data Science,Instagram,Thane,361,3,Not Joined
+347,Full Stack,Walk-in,Pune,209,7,Joined
+1388,Data Science,Walk-in,Other,300,5,Joined
+1961,Data Science,Walk-in,Navi Mumbai,222,1,Not Joined
+1051,Machine Learning,Instagram,Mumbai,555,4,Not Joined
+1973,Python,Instagram,Pune,591,0,Not Joined
+1442,Data Science,Walk-in,Mumbai,202,1,Not Joined
+602,Python,Instagram,Pune,169,4,Not Joined
+1282,AI,Instagram,Navi Mumbai,451,7,Not Joined
+244,Python,Referral,Navi Mumbai,466,0,Not Joined
+1337,Data Science,Referral,Navi Mumbai,80,2,Joined
+1068,Data Science,Referral,Navi Mumbai,549,7,Joined
+1476,Full Stack,Referral,Navi Mumbai,73,5,Joined
+313,Data Science,Instagram,Mumbai,573,2,Not Joined
+436,AI,Instagram,Mumbai,293,2,Not Joined
+1899,Python,Walk-in,Other,211,4,Joined
+1329,Full Stack,Instagram,Navi Mumbai,214,8,Joined
+309,AI,Instagram,Pune,504,2,Not Joined
+431,Data Science,Walk-in,Thane,553,0,Not Joined
+661,Python,Instagram,Navi Mumbai,466,8,Not Joined
+371,Data Science,Walk-in,Mumbai,389,2,Not Joined
+567,Python,Instagram,Mumbai,599,3,Not Joined
+980,Full Stack,Referral,Mumbai,593,3,Not Joined
+182,Data Science,Instagram,Thane,559,6,Not Joined
+1363,Full Stack,Walk-in,Navi Mumbai,543,6,Not Joined
+622,Python,Referral,Pune,157,7,Joined
+819,Data Science,Instagram,Nashik,385,7,Not Joined
+1193,Python,Referral,Pune,487,4,Not Joined
+953,Data Science,Walk-in,Navi Mumbai,558,8,Not Joined
+1422,Web Development,Walk-in,Navi Mumbai,211,5,Joined
+1841,Python,Walk-in,Navi Mumbai,273,5,Joined
+923,Machine Learning,Referral,Thane,462,0,Not Joined
+1074,Data Science,Instagram,Mumbai,228,4,Not Joined
+297,AI,Instagram,Mumbai,229,2,Not Joined
+967,AI,Walk-in,Other,79,8,Joined
+462,Full Stack,Referral,Navi Mumbai,507,7,Joined
+1303,Data Science,Walk-in,Pune,273,5,Joined
+1177,AI,Walk-in,Nashik,272,5,Joined
+378,Data Science,Referral,Pune,84,3,Joined
+799,Full Stack,Referral,Mumbai,154,7,Joined
+1103,Machine Learning,Referral,Thane,161,4,Joined
+106,Python,Instagram,Thane,319,6,Not Joined
+127,AI,Walk-in,Thane,57,1,Joined
+1996,Full Stack,Instagram,Thane,582,3,Not Joined
+839,Full Stack,Referral,Mumbai,46,6,Joined
+356,Full Stack,Instagram,Thane,396,1,Not Joined
+1617,Machine Learning,Walk-in,Nashik,510,6,Not Joined
+683,Data Science,Instagram,Other,325,7,Not Joined
+813,Data Science,Walk-in,Mumbai,129,5,Joined
+1681,Python,Referral,Mumbai,78,5,Joined
+210,Data Science,Referral,Mumbai,325,6,Joined
+1493,Python,Referral,Thane,61,1,Joined
+141,Machine Learning,Referral,Navi Mumbai,275,5,Joined
+1975,Python,Instagram,Mumbai,439,7,Not Joined
+1340,Data Science,Walk-in,Mumbai,126,0,Joined
+1798,Data Science,Instagram,Other,101,0,Not Joined
+1575,Python,Referral,Thane,570,5,Not Joined
+1182,Python,Instagram,Pune,310,7,Not Joined
+1394,Web Development,Instagram,Thane,331,2,Not Joined
+1816,Machine Learning,Walk-in,Mumbai,442,5,Joined
+712,Full Stack,Walk-in,Navi Mumbai,390,6,Joined
+1794,Full Stack,Walk-in,Other,479,6,Not Joined
+893,AI,Referral,Thane,517,1,Not Joined
+860,Data Science,Instagram,Nashik,446,3,Not Joined
+11,Data Science,Instagram,Mumbai,419,6,Not Joined
+1695,Python,Instagram,Pune,331,3,Not Joined
+1428,Machine Learning,Walk-in,Mumbai,399,7,Joined
+283,Python,Instagram,Mumbai,217,1,Not Joined
+811,Machine Learning,Instagram,Mumbai,215,2,Not Joined
+1342,Web Development,Walk-in,Other,284,0,Not Joined
+292,Data Science,Instagram,Mumbai,383,1,Not Joined
+755,Data Science,Referral,Nashik,442,7,Joined
+627,Web Development,Instagram,Navi Mumbai,122,4,Not Joined
+944,AI,Walk-in,Navi Mumbai,383,5,Joined
+862,Web Development,Instagram,Pune,168,5,Not Joined
+130,Web Development,Instagram,Mumbai,500,8,Not Joined
+1176,Web Development,Instagram,Pune,541,7,Not Joined
+324,Python,Instagram,Navi Mumbai,285,2,Not Joined
+1091,Machine Learning,Instagram,Mumbai,531,5,Not Joined
+844,Machine Learning,Referral,Mumbai,557,4,Not Joined
+964,Python,Referral,Thane,418,7,Joined
+1865,Machine Learning,Instagram,Thane,477,3,Not Joined
+866,Full Stack,Walk-in,Thane,564,3,Not Joined
+922,Web Development,Walk-in,Thane,464,8,Not Joined
+696,Full Stack,Walk-in,Nashik,306,6,Joined
+216,Python,Instagram,Pune,474,0,Not Joined
+1781,Data Science,Instagram,Thane,548,4,Not Joined
+1262,AI,Walk-in,Pune,35,0,Joined
+159,Python,Instagram,Other,82,8,Joined
+1059,Web Development,Instagram,Thane,249,2,Not Joined
+989,Python,Walk-in,Thane,100,3,Joined
+842,Full Stack,Referral,Other,510,3,Not Joined
+635,Data Science,Walk-in,Mumbai,50,4,Joined
+517,Python,Instagram,Navi Mumbai,516,0,Not Joined
+1429,Full Stack,Referral,Thane,78,7,Joined
+1748,Python,Instagram,Other,525,0,Not Joined
+598,Data Science,Instagram,Mumbai,367,8,Not Joined
+196,Python,Instagram,Mumbai,432,4,Not Joined
+1784,Full Stack,Referral,Mumbai,346,6,Joined
+870,Machine Learning,Instagram,Pune,474,0,Not Joined
+411,Python,Walk-in,Mumbai,280,8,Joined
+97,Web Development,Walk-in,Mumbai,202,0,Not Joined
+1001,Data Science,Walk-in,Navi Mumbai,400,2,Not Joined
+1506,Python,Walk-in,Mumbai,84,3,Joined
+157,Full Stack,Instagram,Navi Mumbai,399,6,Not Joined
+420,AI,Instagram,Mumbai,367,5,Not Joined
+1803,Python,Referral,Mumbai,461,3,Not Joined
+478,Full Stack,Referral,Navi Mumbai,322,4,Joined
+1856,Python,Instagram,Pune,60,8,Joined
+669,Data Science,Walk-in,Thane,452,1,Not Joined
+1418,Data Science,Walk-in,Navi Mumbai,360,6,Joined
+1872,Python,Instagram,Mumbai,484,6,Not Joined
+1300,AI,Referral,Mumbai,238,7,Joined
+448,AI,Instagram,Pune,481,2,Not Joined
+554,Full Stack,Referral,Nashik,213,0,Not Joined
+179,Machine Learning,Walk-in,Navi Mumbai,105,0,Joined
+391,Machine Learning,Instagram,Mumbai,244,3,Not Joined
+579,Web Development,Instagram,Other,317,8,Not Joined
+1478,AI,Walk-in,Thane,261,7,Joined
+1707,Full Stack,Walk-in,Nashik,201,1,Not Joined
+1288,Python,Referral,Mumbai,222,8,Joined
+1645,Data Science,Referral,Thane,237,7,Joined
+1024,Machine Learning,Instagram,Thane,227,1,Not Joined
+821,AI,Referral,Mumbai,243,4,Joined
+1825,Full Stack,Instagram,Mumbai,549,4,Not Joined
+985,AI,Walk-in,Thane,460,2,Not Joined
+1339,Data Science,Walk-in,Other,153,4,Joined
+665,Data Science,Walk-in,Pune,405,5,Joined
+143,Web Development,Walk-in,Mumbai,392,0,Not Joined
+1517,Full Stack,Instagram,Pune,65,2,Not Joined
+1430,Machine Learning,Walk-in,Thane,191,6,Joined
+865,Web Development,Instagram,Navi Mumbai,552,6,Not Joined
+422,AI,Instagram,Other,303,4,Not Joined
+637,Web Development,Referral,Navi Mumbai,344,3,Joined
+1407,AI,Referral,Other,212,8,Joined
+800,Machine Learning,Instagram,Thane,150,4,Joined
+1404,AI,Instagram,Mumbai,508,5,Not Joined
+616,Machine Learning,Instagram,Navi Mumbai,56,6,Joined
+295,Data Science,Instagram,Navi Mumbai,371,4,Not Joined
+924,AI,Instagram,Nashik,47,5,Joined
+1269,Full Stack,Walk-in,Nashik,257,0,Not Joined
+1903,AI,Referral,Mumbai,51,6,Joined
+89,Machine Learning,Referral,Pune,287,3,Joined
+42,Web Development,Walk-in,Mumbai,457,0,Not Joined
+1802,AI,Referral,Mumbai,13,4,Joined
+1934,Full Stack,Instagram,Other,296,4,Not Joined
+132,Python,Instagram,Mumbai,407,2,Not Joined
+1002,Web Development,Referral,Navi Mumbai,561,6,Not Joined
+1158,Machine Learning,Instagram,Pune,554,4,Not Joined
+1095,Python,Instagram,Mumbai,203,7,Not Joined
+1855,Machine Learning,Walk-in,Navi Mumbai,21,7,Joined
+1345,AI,Instagram,Other,242,6,Not Joined
+1499,Python,Instagram,Thane,275,6,Not Joined
+165,Data Science,Instagram,Thane,19,2,Not Joined
+725,Full Stack,Instagram,Mumbai,598,6,Not Joined
+291,Data Science,Walk-in,Navi Mumbai,225,7,Joined
+1209,Python,Instagram,Nashik,274,8,Not Joined
+1589,Web Development,Instagram,Other,51,2,Not Joined
+1897,Full Stack,Instagram,Other,270,3,Not Joined
+1642,AI,Referral,Pune,180,3,Joined
+1362,Python,Instagram,Mumbai,103,4,Not Joined
+779,AI,Instagram,Mumbai,389,1,Not Joined
+840,Full Stack,Instagram,Mumbai,397,7,Not Joined
+349,Python,Walk-in,Pune,201,1,Not Joined
+1945,AI,Instagram,Other,108,6,Joined
+572,AI,Referral,Thane,400,2,Not Joined
+918,Machine Learning,Referral,Navi Mumbai,58,3,Joined
+977,Full Stack,Referral,Mumbai,529,1,Not Joined
+1914,Python,Referral,Navi Mumbai,81,4,Joined
+1469,Machine Learning,Referral,Pune,52,3,Joined
+1592,Machine Learning,Instagram,Navi Mumbai,127,4,Joined
+1318,AI,Instagram,Other,486,8,Not Joined
+1845,Machine Learning,Instagram,Nashik,381,8,Not Joined
+137,Web Development,Instagram,Thane,545,5,Not Joined
+459,Data Science,Instagram,Navi Mumbai,185,0,Not Joined
+376,Python,Instagram,Navi Mumbai,419,5,Not Joined
+1343,Machine Learning,Walk-in,Mumbai,542,2,Not Joined
+334,Data Science,Walk-in,Thane,140,5,Joined
+1160,Data Science,Instagram,Mumbai,195,6,Joined
+1761,Web Development,Instagram,Pune,391,7,Not Joined
+1458,Full Stack,Walk-in,Navi Mumbai,42,1,Joined
+817,Full Stack,Instagram,Other,578,4,Not Joined
+1115,Full Stack,Instagram,Mumbai,65,4,Joined
+1006,Full Stack,Referral,Mumbai,257,2,Joined
+1857,AI,Instagram,Mumbai,230,4,Not Joined
+1955,Machine Learning,Instagram,Mumbai,507,5,Not Joined
+1851,Python,Instagram,Mumbai,493,7,Not Joined
+911,Full Stack,Instagram,Nashik,483,8,Not Joined
+1930,Data Science,Instagram,Nashik,417,6,Not Joined
+1126,Full Stack,Walk-in,Thane,365,2,Not Joined
+329,Web Development,Walk-in,Mumbai,12,2,Joined
+1248,Data Science,Instagram,Nashik,355,1,Not Joined
+319,Data Science,Instagram,Navi Mumbai,203,0,Not Joined
+1690,AI,Instagram,Thane,252,4,Not Joined
+1359,Python,Referral,Nashik,115,8,Joined
+1733,Web Development,Instagram,Thane,230,7,Not Joined
+168,Data Science,Instagram,Mumbai,90,0,Not Joined
+13,AI,Referral,Thane,476,6,Joined
+1927,Full Stack,Walk-in,Pune,501,0,Not Joined
+172,Data Science,Instagram,Other,155,6,Joined
+650,Web Development,Instagram,Mumbai,95,1,Not Joined
+1062,Machine Learning,Instagram,Other,574,3,Not Joined
+261,Full Stack,Referral,Mumbai,294,1,Not Joined
+1367,AI,Instagram,Thane,244,0,Not Joined
+1549,Data Science,Instagram,Mumbai,379,0,Not Joined
+902,Data Science,Referral,Navi Mumbai,127,2,Joined
+673,Data Science,Walk-in,Thane,367,6,Joined
+259,Full Stack,Instagram,Navi Mumbai,459,4,Not Joined
+845,Data Science,Walk-in,Mumbai,219,7,Joined
+868,Data Science,Referral,Mumbai,450,3,Joined
+1800,Data Science,Walk-in,Mumbai,282,5,Joined
+139,Python,Instagram,Thane,134,8,Joined
+894,Python,Walk-in,Mumbai,137,4,Joined
+1838,Python,Instagram,Navi Mumbai,592,3,Not Joined
+550,AI,Instagram,Pune,540,3,Not Joined
+320,Python,Instagram,Navi Mumbai,467,1,Not Joined
+1527,Python,Referral,Thane,345,0,Not Joined
+1806,AI,Referral,Mumbai,212,5,Joined
+1178,Data Science,Referral,Mumbai,409,1,Not Joined
+559,AI,Instagram,Other,333,4,Not Joined
+140,Machine Learning,Referral,Thane,88,3,Joined
+1735,Data Science,Instagram,Thane,412,3,Not Joined
+532,Machine Learning,Referral,Mumbai,556,2,Not Joined
+225,Python,Instagram,Thane,313,5,Not Joined
+724,AI,Instagram,Navi Mumbai,75,2,Not Joined
+787,Full Stack,Referral,Nashik,397,8,Joined
+1718,Full Stack,Instagram,Navi Mumbai,252,1,Not Joined
+1008,AI,Instagram,Pune,278,6,Joined
+410,Data Science,Instagram,Thane,549,6,Not Joined
+326,AI,Referral,Other,156,7,Joined
+1766,Python,Instagram,Thane,268,3,Not Joined
+300,Data Science,Instagram,Thane,448,3,Not Joined
+1263,Python,Instagram,Thane,139,2,Not Joined
+1946,Web Development,Instagram,Navi Mumbai,456,2,Not Joined
+26,AI,Instagram,Pune,502,6,Not Joined
+1859,AI,Instagram,Mumbai,71,0,Not Joined
+715,Python,Instagram,Navi Mumbai,419,6,Not Joined
+1010,Web Development,Instagram,Navi Mumbai,243,0,Not Joined
+194,Full Stack,Walk-in,Thane,226,0,Not Joined
+441,Data Science,Walk-in,Nashik,140,2,Joined
+574,Full Stack,Instagram,Pune,459,0,Not Joined
+947,Data Science,Walk-in,Thane,280,8,Joined
+998,Data Science,Instagram,Navi Mumbai,142,3,Not Joined
+504,AI,Referral,Mumbai,246,6,Joined
+606,Web Development,Walk-in,Nashik,131,2,Joined
+1717,Data Science,Instagram,Mumbai,507,6,Not Joined
+1164,AI,Walk-in,Navi Mumbai,200,5,Joined
+1787,Full Stack,Walk-in,Mumbai,188,5,Joined
+847,Data Science,Referral,Other,572,6,Not Joined
+4,Full Stack,Instagram,Mumbai,375,5,Not Joined
+1287,Data Science,Instagram,Other,446,3,Not Joined
+1223,Web Development,Instagram,Mumbai,451,8,Not Joined
+468,Machine Learning,Instagram,Mumbai,228,0,Not Joined
+322,AI,Walk-in,Other,314,0,Not Joined
+6,Data Science,Referral,Mumbai,336,1,Not Joined
+223,Data Science,Instagram,Nashik,122,6,Joined
+1375,Python,Referral,Navi Mumbai,363,2,Not Joined
+548,Full Stack,Instagram,Thane,53,6,Joined
+229,Machine Learning,Instagram,Navi Mumbai,265,6,Not Joined
+40,Web Development,Instagram,Thane,520,5,Not Joined
+543,Python,Referral,Mumbai,299,4,Joined
+243,Machine Learning,Walk-in,Pune,515,6,Not Joined
+899,Data Science,Instagram,Mumbai,373,8,Not Joined
+1134,Python,Walk-in,Mumbai,137,7,Joined
+1449,Machine Learning,Walk-in,Navi Mumbai,230,2,Joined
+1869,Data Science,Walk-in,Pune,565,2,Not Joined
+843,Data Science,Referral,Navi Mumbai,324,4,Joined
+1419,Web Development,Instagram,Navi Mumbai,169,0,Not Joined
+1654,Python,Instagram,Navi Mumbai,231,6,Not Joined
+1970,Data Science,Instagram,Pune,556,7,Not Joined
+662,Machine Learning,Referral,Thane,16,7,Joined
+1211,Web Development,Instagram,Other,156,7,Not Joined
+315,AI,Referral,Other,141,7,Joined
+692,Web Development,Walk-in,Navi Mumbai,250,0,Not Joined
+1504,Python,Instagram,Navi Mumbai,234,4,Not Joined
+425,Data Science,Instagram,Navi Mumbai,51,4,Joined
+595,Machine Learning,Instagram,Navi Mumbai,542,5,Not Joined
+1964,Python,Walk-in,Pune,128,0,Not Joined
+623,Python,Instagram,Mumbai,518,8,Not Joined
+1171,Full Stack,Walk-in,Navi Mumbai,368,5,Joined
+1044,Full Stack,Instagram,Thane,385,1,Not Joined
+228,Python,Walk-in,Thane,104,1,Joined
+1118,Machine Learning,Instagram,Navi Mumbai,250,7,Not Joined
+1332,AI,Walk-in,Navi Mumbai,594,6,Not Joined
+1316,Full Stack,Walk-in,Navi Mumbai,416,0,Not Joined
+67,Data Science,Instagram,Mumbai,535,1,Not Joined
+25,Web Development,Instagram,Thane,176,2,Not Joined
+145,Python,Instagram,Other,170,2,Not Joined
+537,AI,Walk-in,Navi Mumbai,324,7,Joined
+812,AI,Walk-in,Nashik,169,2,Joined
+1467,Machine Learning,Instagram,Pune,573,6,Not Joined
+86,Python,Instagram,Mumbai,232,8,Not Joined
+1661,Full Stack,Walk-in,Mumbai,506,0,Not Joined
+1646,AI,Instagram,Mumbai,456,0,Not Joined
+1805,Python,Instagram,Navi Mumbai,12,6,Joined
+1818,AI,Referral,Thane,140,6,Joined
+1577,Data Science,Instagram,Thane,182,3,Not Joined
+1145,Python,Instagram,Navi Mumbai,536,7,Not Joined
+363,Web Development,Instagram,Pune,221,8,Not Joined
+1612,Full Stack,Instagram,Thane,175,8,Joined
+1866,Machine Learning,Instagram,Navi Mumbai,557,3,Not Joined
+1027,Machine Learning,Referral,Mumbai,469,2,Not Joined
+1031,Data Science,Instagram,Navi Mumbai,143,2,Not Joined
+1304,Web Development,Instagram,Nashik,135,4,Not Joined
+1356,Machine Learning,Instagram,Navi Mumbai,334,5,Not Joined
+1731,Python,Instagram,Pune,476,8,Not Joined
+666,Data Science,Instagram,Thane,181,4,Joined
+365,Machine Learning,Walk-in,Mumbai,450,0,Not Joined
+78,Data Science,Instagram,Mumbai,387,6,Not Joined
+28,Web Development,Referral,Mumbai,388,4,Joined
+1437,Python,Instagram,Mumbai,269,4,Not Joined
+526,Web Development,Instagram,Navi Mumbai,383,8,Not Joined
+1835,AI,Instagram,Pune,554,0,Not Joined
+56,Machine Learning,Walk-in,Mumbai,402,7,Joined
+639,Python,Referral,Pune,524,7,Joined
+303,Web Development,Walk-in,Pune,131,4,Joined
+719,Data Science,Referral,Navi Mumbai,207,6,Joined
+625,Full Stack,Instagram,Other,10,4,Joined
+8,Machine Learning,Referral,Navi Mumbai,209,1,Joined
+804,Full Stack,Referral,Mumbai,243,3,Joined
+1050,Data Science,Instagram,Navi Mumbai,110,0,Not Joined
+337,Machine Learning,Instagram,Thane,352,4,Not Joined
+48,Web Development,Walk-in,Thane,545,8,Not Joined
+1764,Web Development,Instagram,Mumbai,158,2,Not Joined
+107,Web Development,Referral,Other,277,3,Joined
+350,Full Stack,Instagram,Thane,119,6,Joined
+1080,Machine Learning,Referral,Navi Mumbai,20,3,Joined
+239,Full Stack,Instagram,Thane,11,4,Joined
+214,Python,Referral,Mumbai,367,0,Not Joined
+1776,Python,Referral,Navi Mumbai,35,6,Joined
+1139,Web Development,Walk-in,Thane,353,2,Not Joined
+794,Full Stack,Instagram,Mumbai,360,8,Not Joined
+1587,Full Stack,Instagram,Navi Mumbai,130,2,Not Joined
+1583,Full Stack,Instagram,Pune,527,2,Not Joined
+1672,Machine Learning,Instagram,Mumbai,427,3,Not Joined
+524,AI,Instagram,Thane,232,4,Not Joined
+233,Full Stack,Referral,Navi Mumbai,332,3,Joined
+645,Data Science,Instagram,Thane,70,4,Joined
+1508,Web Development,Instagram,Navi Mumbai,92,6,Joined
+534,Full Stack,Instagram,Navi Mumbai,598,1,Not Joined
+1942,Python,Referral,Mumbai,521,2,Not Joined
+604,Data Science,Instagram,Navi Mumbai,459,5,Not Joined
+1330,Web Development,Walk-in,Navi Mumbai,77,3,Joined
+1075,Machine Learning,Walk-in,Other,47,2,Joined
+1305,AI,Instagram,Navi Mumbai,355,3,Not Joined
+61,Python,Instagram,Mumbai,470,1,Not Joined
+1264,Web Development,Instagram,Mumbai,62,8,Joined
+93,AI,Instagram,Navi Mumbai,263,0,Not Joined
+667,Python,Instagram,Mumbai,345,4,Not Joined
+281,Machine Learning,Instagram,Mumbai,151,1,Not Joined
+1114,Web Development,Instagram,Thane,59,5,Joined
+360,Full Stack,Instagram,Mumbai,199,8,Joined
+1129,Python,Referral,Navi Mumbai,14,4,Joined
+1170,Python,Instagram,Pune,369,5,Not Joined
+848,Machine Learning,Instagram,Mumbai,240,4,Not Joined
+1522,Machine Learning,Instagram,Thane,36,1,Not Joined
+111,Python,Instagram,Thane,500,7,Not Joined
+43,Data Science,Walk-in,Navi Mumbai,64,2,Joined
+126,Web Development,Walk-in,Thane,471,6,Not Joined
+205,Full Stack,Walk-in,Mumbai,284,0,Not Joined
+53,Machine Learning,Instagram,Pune,283,8,Not Joined
+546,Python,Instagram,Pune,142,2,Not Joined
+69,Data Science,Instagram,Thane,550,8,Not Joined
+1741,AI,Referral,Nashik,452,7,Joined
+1548,Full Stack,Instagram,Mumbai,85,7,Joined
+184,Machine Learning,Instagram,Navi Mumbai,230,5,Not Joined
+138,AI,Walk-in,Navi Mumbai,368,3,Not Joined
+900,Data Science,Instagram,Other,103,3,Not Joined
+797,Machine Learning,Instagram,Mumbai,456,7,Not Joined
+133,Data Science,Walk-in,Thane,400,0,Not Joined
+81,Machine Learning,Instagram,Thane,276,4,Not Joined
+1987,AI,Instagram,Thane,28,4,Joined
+1541,AI,Instagram,Mumbai,119,0,Not Joined
+542,Full Stack,Referral,Navi Mumbai,244,4,Joined
+1669,Data Science,Instagram,Mumbai,400,3,Not Joined
+984,Data Science,Referral,Pune,486,2,Not Joined
+166,AI,Referral,Navi Mumbai,215,6,Joined
+249,Machine Learning,Walk-in,Thane,116,5,Joined
+447,Machine Learning,Instagram,Mumbai,258,4,Not Joined
+1515,Data Science,Referral,Mumbai,218,7,Joined
+859,Full Stack,Instagram,Other,353,7,Not Joined
+1212,Web Development,Walk-in,Mumbai,187,5,Joined
+98,Web Development,Walk-in,Mumbai,230,8,Joined
+1974,Web Development,Walk-in,Nashik,187,3,Joined
+738,AI,Walk-in,Navi Mumbai,577,5,Not Joined
+1256,Web Development,Instagram,Navi Mumbai,208,7,Not Joined
+103,Python,Instagram,Navi Mumbai,510,2,Not Joined
+435,Data Science,Referral,Mumbai,56,8,Joined
+75,AI,Referral,Thane,222,1,Joined
+1792,AI,Instagram,Thane,324,3,Not Joined
+1235,Full Stack,Instagram,Navi Mumbai,198,6,Not Joined
+919,AI,Instagram,Pune,391,7,Not Joined
+1712,Data Science,Walk-in,Other,478,2,Not Joined
+1671,Python,Instagram,Nashik,311,7,Not Joined
+1621,Web Development,Walk-in,Mumbai,595,5,Not Joined
+763,Python,Walk-in,Pune,545,2,Not Joined
+990,AI,Referral,Pune,382,2,Not Joined
+389,AI,Walk-in,Mumbai,235,2,Joined
+236,AI,Walk-in,Navi Mumbai,286,4,Joined
+1507,Full Stack,Referral,Navi Mumbai,69,0,Joined
+268,AI,Walk-in,Mumbai,45,6,Joined
+1188,Data Science,Instagram,Navi Mumbai,261,3,Not Joined
+118,Data Science,Walk-in,Navi Mumbai,342,6,Joined
+1607,Data Science,Referral,Nashik,261,7,Joined
+674,Web Development,Instagram,Mumbai,458,5,Not Joined
+250,Machine Learning,Instagram,Other,413,4,Not Joined
+1453,Machine Learning,Walk-in,Mumbai,64,5,Joined
+1995,AI,Instagram,Mumbai,193,5,Joined
+95,AI,Instagram,Navi Mumbai,571,4,Not Joined
+34,Machine Learning,Referral,Other,212,3,Joined
+1464,Full Stack,Walk-in,Navi Mumbai,361,8,Joined
+1668,Machine Learning,Instagram,Pune,501,8,Not Joined
+449,Python,Instagram,Navi Mumbai,118,1,Not Joined
+717,AI,Walk-in,Thane,327,4,Joined
+1810,Data Science,Instagram,Navi Mumbai,208,3,Not Joined
+1518,Machine Learning,Instagram,Pune,547,7,Not Joined
+1,Python,Instagram,Thane,517,8,Not Joined
+1376,Machine Learning,Referral,Pune,338,6,Joined
+1102,Machine Learning,Walk-in,Thane,591,5,Not Joined
+1109,Full Stack,Walk-in,Pune,37,4,Joined
+1227,Python,Instagram,Thane,325,5,Not Joined
+83,Python,Instagram,Thane,428,2,Not Joined
+1289,Data Science,Referral,Mumbai,226,2,Joined
+677,Data Science,Instagram,Mumbai,559,3,Not Joined
+1921,Full Stack,Referral,Mumbai,236,4,Joined
+1047,Python,Instagram,Navi Mumbai,80,2,Not Joined
+771,Data Science,Instagram,Mumbai,191,6,Joined
+1947,Web Development,Walk-in,Navi Mumbai,491,2,Not Joined
+1281,Full Stack,Instagram,Other,96,7,Joined
+1581,Python,Instagram,Mumbai,466,3,Not Joined
+1489,Python,Instagram,Thane,565,7,Not Joined
+405,Python,Walk-in,Other,419,8,Not Joined
+1728,Machine Learning,Instagram,Mumbai,222,5,Joined
+1299,Full Stack,Instagram,Navi Mumbai,90,6,Joined
+1341,Python,Referral,Pune,215,2,Joined
+105,Machine Learning,Referral,Mumbai,547,1,Not Joined
+689,AI,Instagram,Navi Mumbai,55,7,Joined
+1306,Machine Learning,Instagram,Navi Mumbai,184,1,Not Joined
+827,Python,Walk-in,Thane,508,4,Not Joined
+63,AI,Referral,Pune,492,8,Joined
+853,Python,Instagram,Pune,64,8,Joined
+1354,AI,Walk-in,Navi Mumbai,127,8,Joined
+224,Python,Instagram,Pune,241,7,Not Joined
+146,Data Science,Referral,Thane,63,5,Joined
+1089,Machine Learning,Walk-in,Thane,293,5,Joined
+374,Full Stack,Instagram,Navi Mumbai,257,5,Not Joined
+1421,Python,Referral,Mumbai,171,1,Joined
+1143,Full Stack,Walk-in,Thane,80,1,Joined
+1827,Data Science,Instagram,Thane,235,3,Not Joined
+1495,Full Stack,Walk-in,Navi Mumbai,182,6,Joined
+1602,Python,Walk-in,Navi Mumbai,187,7,Joined
+1271,Full Stack,Instagram,Mumbai,162,5,Joined
+10,AI,Instagram,Mumbai,472,7,Not Joined
+450,Data Science,Instagram,Thane,24,8,Joined
+709,Python,Instagram,Pune,132,4,Joined
+256,Full Stack,Walk-in,Thane,244,7,Joined
+883,Data Science,Instagram,Pune,109,4,Not Joined
+390,AI,Walk-in,Mumbai,578,8,Not Joined
+909,Python,Instagram,Thane,319,6,Not Joined
+925,Web Development,Instagram,Mumbai,590,0,Not Joined
+1704,Web Development,Referral,Mumbai,467,0,Not Joined
+1233,Python,Instagram,Thane,219,1,Not Joined
+461,Data Science,Referral,Navi Mumbai,336,1,Not Joined
+1270,Python,Walk-in,Navi Mumbai,299,6,Joined
+1760,Web Development,Referral,Navi Mumbai,88,6,Joined
+1169,Data Science,Referral,Mumbai,152,5,Joined
+959,Data Science,Instagram,Mumbai,149,0,Not Joined
+502,Web Development,Referral,Navi Mumbai,58,8,Joined
+740,Python,Instagram,Thane,153,7,Not Joined
+1850,Full Stack,Instagram,Navi Mumbai,397,3,Not Joined
+869,Machine Learning,Instagram,Thane,212,6,Not Joined
+732,AI,Instagram,Mumbai,69,5,Joined
+540,Data Science,Referral,Mumbai,266,4,Joined
+1202,Data Science,Walk-in,Other,261,0,Not Joined
+698,Full Stack,Instagram,Navi Mumbai,272,7,Not Joined
+1393,Data Science,Referral,Nashik,248,5,Joined
+1377,Web Development,Referral,Thane,173,2,Joined
+1146,Machine Learning,Instagram,Nashik,333,7,Not Joined
+1032,Full Stack,Instagram,Navi Mumbai,280,0,Not Joined
+373,Data Science,Walk-in,Mumbai,122,6,Joined
+668,Data Science,Walk-in,Pune,61,3,Joined
+1526,Python,Instagram,Mumbai,562,3,Not Joined
+358,Full Stack,Instagram,Thane,373,1,Not Joined
+968,Python,Walk-in,Thane,132,8,Joined
+784,Python,Referral,Mumbai,380,4,Joined
+736,Machine Learning,Referral,Mumbai,217,4,Joined
+1036,Full Stack,Instagram,Navi Mumbai,8,8,Joined
+971,Full Stack,Instagram,Navi Mumbai,535,7,Not Joined
+1525,Web Development,Instagram,Navi Mumbai,185,1,Not Joined
+1487,Python,Instagram,Mumbai,424,2,Not Joined
+1524,Data Science,Instagram,Navi Mumbai,241,0,Not Joined
+1491,Python,Instagram,Mumbai,438,7,Not Joined
+1643,Web Development,Instagram,Navi Mumbai,391,6,Not Joined
+1253,Data Science,Walk-in,Thane,298,1,Not Joined
+1694,Data Science,Instagram,Thane,577,6,Not Joined
+1750,Data Science,Referral,Thane,262,2,Joined
+1237,Machine Learning,Instagram,Thane,407,8,Not Joined
+886,Data Science,Referral,Nashik,114,4,Joined
+80,Data Science,Referral,Mumbai,11,5,Joined
+1173,Full Stack,Instagram,Mumbai,496,0,Not Joined
+815,Machine Learning,Walk-in,Pune,196,5,Joined
+1286,Web Development,Instagram,Thane,439,1,Not Joined
+672,Machine Learning,Instagram,Nashik,334,0,Not Joined
+1532,Full Stack,Referral,Mumbai,296,4,Joined
+58,Data Science,Instagram,Mumbai,363,8,Not Joined
+134,Python,Walk-in,Thane,531,1,Not Joined
+1141,AI,Instagram,Thane,487,5,Not Joined
+934,Web Development,Walk-in,Navi Mumbai,310,8,Joined
+1685,Data Science,Walk-in,Mumbai,391,3,Not Joined
+824,Python,Instagram,Navi Mumbai,367,7,Not Joined
+1215,Full Stack,Instagram,Navi Mumbai,422,2,Not Joined
+505,Full Stack,Instagram,Navi Mumbai,117,3,Not Joined
+1775,AI,Walk-in,Mumbai,587,3,Not Joined
+348,Data Science,Instagram,Thane,409,8,Not Joined
+387,Python,Instagram,Other,11,3,Not Joined
+1025,Machine Learning,Instagram,Other,7,5,Joined
+895,Full Stack,Instagram,Navi Mumbai,596,5,Not Joined
+829,AI,Instagram,Navi Mumbai,593,4,Not Joined
+1893,AI,Walk-in,Navi Mumbai,266,3,Joined
+476,Machine Learning,Referral,Navi Mumbai,186,8,Joined
+1471,Full Stack,Instagram,Thane,437,7,Not Joined
+1448,AI,Walk-in,Thane,292,1,Not Joined
+1582,Python,Referral,Navi Mumbai,84,7,Joined
+653,Full Stack,Instagram,Navi Mumbai,593,8,Not Joined
+173,Web Development,Instagram,Navi Mumbai,145,6,Joined
+1150,Machine Learning,Instagram,Mumbai,27,8,Joined
+39,Full Stack,Instagram,Thane,150,2,Not Joined
+714,Web Development,Instagram,Pune,275,5,Not Joined
+91,Data Science,Referral,Thane,70,5,Joined
+1937,Python,Instagram,Thane,94,1,Not Joined
+1206,AI,Referral,Navi Mumbai,211,6,Joined
+876,Data Science,Instagram,Thane,110,3,Not Joined
+1352,Full Stack,Instagram,Other,48,1,Not Joined
+1890,Machine Learning,Instagram,Navi Mumbai,85,6,Joined
+1094,Web Development,Referral,Mumbai,467,5,Joined
+1156,AI,Walk-in,Navi Mumbai,56,0,Joined
+1782,Machine Learning,Instagram,Navi Mumbai,573,4,Not Joined
+1959,Full Stack,Instagram,Pune,31,2,Not Joined
+500,Machine Learning,Instagram,Navi Mumbai,108,0,Not Joined
+339,Web Development,Instagram,Navi Mumbai,83,5,Joined
+1189,Python,Referral,Other,213,8,Joined
+29,Full Stack,Instagram,Thane,593,6,Not Joined
+1218,Full Stack,Instagram,Thane,359,2,Not Joined
+1400,AI,Walk-in,Nashik,346,5,Joined
+1821,Python,Instagram,Pune,510,6,Not Joined
+946,Data Science,Instagram,Other,303,0,Not Joined
+170,Full Stack,Instagram,Mumbai,376,7,Not Joined
+1405,Full Stack,Walk-in,Navi Mumbai,278,1,Not Joined
+1198,Machine Learning,Referral,Mumbai,148,4,Joined
+1254,Data Science,Instagram,Mumbai,586,1,Not Joined
+1614,Python,Referral,Mumbai,304,2,Joined
+913,Full Stack,Walk-in,Navi Mumbai,564,4,Not Joined
+492,Full Stack,Instagram,Thane,196,7,Not Joined
+954,Machine Learning,Instagram,Thane,72,6,Joined
+1098,Data Science,Instagram,Mumbai,68,6,Joined
+1033,Python,Referral,Thane,295,8,Joined
+588,Data Science,Walk-in,Mumbai,409,1,Not Joined
+751,Data Science,Instagram,Navi Mumbai,28,7,Joined
+658,Python,Referral,Navi Mumbai,323,4,Joined
+235,Data Science,Walk-in,Mumbai,67,3,Joined
+733,Full Stack,Instagram,Thane,294,3,Not Joined
+1989,Web Development,Instagram,Thane,60,2,Not Joined
+1633,Full Stack,Instagram,Mumbai,71,7,Joined
+1157,Data Science,Referral,Mumbai,213,3,Joined
+1470,AI,Instagram,Navi Mumbai,332,1,Not Joined
+1425,Machine Learning,Referral,Navi Mumbai,520,2,Not Joined
+1628,Web Development,Referral,Navi Mumbai,190,4,Joined
+935,Data Science,Walk-in,Navi Mumbai,531,3,Not Joined
+1210,Machine Learning,Walk-in,Mumbai,225,6,Joined
+1066,AI,Instagram,Mumbai,147,7,Joined
+109,Python,Instagram,Nashik,424,8,Not Joined
+1543,Full Stack,Instagram,Nashik,551,0,Not Joined
+569,Machine Learning,Referral,Mumbai,348,6,Joined
+1168,Web Development,Instagram,Mumbai,360,6,Not Joined
+1175,Full Stack,Instagram,Navi Mumbai,579,2,Not Joined
+891,AI,Instagram,Navi Mumbai,69,1,Not Joined
+948,Machine Learning,Walk-in,Thane,182,2,Joined
+1049,Machine Learning,Instagram,Navi Mumbai,414,6,Not Joined
+1353,Web Development,Referral,Mumbai,577,0,Not Joined
+1778,Web Development,Walk-in,Mumbai,272,2,Not Joined
+1447,Full Stack,Referral,Navi Mumbai,446,5,Joined
+885,AI,Instagram,Mumbai,384,4,Not Joined
+1673,Machine Learning,Walk-in,Thane,421,1,Not Joined
+851,Data Science,Walk-in,Other,195,8,Joined
+735,Python,Referral,Navi Mumbai,471,2,Not Joined
+718,Machine Learning,Referral,Other,60,1,Joined
+455,Data Science,Walk-in,Nashik,380,5,Joined
+265,Machine Learning,Walk-in,Thane,308,2,Not Joined
+76,AI,Referral,Thane,449,0,Not Joined
+1658,Python,Walk-in,Nashik,455,3,Not Joined
+445,AI,Instagram,Navi Mumbai,385,3,Not Joined
+396,Machine Learning,Instagram,Pune,358,0,Not Joined
+177,Full Stack,Instagram,Thane,375,0,Not Joined
+1043,Python,Instagram,Mumbai,209,1,Not Joined
+1736,Machine Learning,Instagram,Thane,461,0,Not Joined
+1402,Data Science,Instagram,Other,77,7,Joined
+1381,Data Science,Instagram,Mumbai,215,3,Not Joined
+596,Web Development,Referral,Thane,587,1,Not Joined
+62,Python,Walk-in,Mumbai,450,2,Not Joined
+1297,Data Science,Walk-in,Navi Mumbai,363,3,Joined
+873,Full Stack,Referral,Mumbai,105,6,Joined
+1490,Web Development,Instagram,Other,448,2,Not Joined
+1879,Python,Walk-in,Navi Mumbai,264,4,Joined
+279,AI,Walk-in,Mumbai,195,3,Joined
+37,Python,Instagram,Other,284,6,Not Joined
+1976,Machine Learning,Referral,Other,111,0,Not Joined
+663,Full Stack,Instagram,Navi Mumbai,160,8,Joined
+1954,AI,Instagram,Thane,81,6,Joined
+1445,Machine Learning,Referral,Mumbai,435,8,Joined
+978,Data Science,Instagram,Mumbai,148,1,Not Joined
+1572,Data Science,Walk-in,Mumbai,199,3,Joined
+739,Web Development,Referral,Navi Mumbai,475,4,Joined
+192,Machine Learning,Referral,Nashik,411,3,Not Joined
+920,Data Science,Instagram,Navi Mumbai,269,4,Not Joined
+457,Data Science,Instagram,Thane,170,2,Not Joined
+676,Machine Learning,Instagram,Nashik,220,0,Not Joined
+761,Data Science,Instagram,Navi Mumbai,591,7,Not Joined
+1808,Data Science,Instagram,Other,37,5,Joined
+1603,Python,Instagram,Mumbai,573,5,Not Joined
+729,Python,Instagram,Thane,47,2,Not Joined
+413,Machine Learning,Instagram,Thane,361,8,Not Joined
+1099,AI,Instagram,Navi Mumbai,234,4,Not Joined
+826,Machine Learning,Referral,Mumbai,206,6,Joined
+1640,Machine Learning,Instagram,Mumbai,245,7,Not Joined
+617,Data Science,Instagram,Pune,470,8,Not Joined
+115,Full Stack,Walk-in,Thane,29,6,Joined
+418,Python,Instagram,Mumbai,35,8,Joined
+1911,Python,Instagram,Navi Mumbai,357,1,Not Joined
+970,Web Development,Instagram,Navi Mumbai,349,1,Not Joined
+605,Data Science,Instagram,Pune,157,5,Joined
+1919,Python,Walk-in,Mumbai,167,5,Joined
+90,Web Development,Instagram,Mumbai,408,5,Not Joined
+849,Web Development,Walk-in,Pune,285,2,Not Joined
+1520,Machine Learning,Instagram,Thane,16,4,Joined
+1918,Full Stack,Instagram,Thane,459,0,Not Joined
+754,Python,Instagram,Navi Mumbai,212,6,Not Joined
+499,Machine Learning,Referral,Mumbai,335,4,Joined
+1277,Python,Referral,Mumbai,60,5,Joined
+1326,Python,Referral,Thane,589,5,Not Joined
+12,Machine Learning,Instagram,Navi Mumbai,73,8,Joined
+397,Machine Learning,Instagram,Mumbai,337,5,Not Joined
+285,Full Stack,Instagram,Thane,343,3,Not Joined
+1067,Python,Instagram,Navi Mumbai,356,3,Not Joined
+1192,Full Stack,Referral,Thane,393,1,Not Joined
+1745,Web Development,Instagram,Mumbai,388,8,Not Joined
+691,Python,Walk-in,Navi Mumbai,257,6,Joined
+1753,Data Science,Instagram,Mumbai,494,4,Not Joined
+1876,Web Development,Instagram,Mumbai,175,0,Not Joined
+690,Data Science,Instagram,Other,180,2,Not Joined
+852,AI,Instagram,Navi Mumbai,13,4,Joined
+160,AI,Walk-in,Thane,416,4,Not Joined
+896,Python,Referral,Mumbai,544,4,Joined
+1576,Data Science,Instagram,Mumbai,577,7,Not Joined
+258,Full Stack,Instagram,Navi Mumbai,475,5,Not Joined
+336,Data Science,Instagram,Mumbai,223,3,Not Joined
+1880,Full Stack,Instagram,Navi Mumbai,377,6,Not Joined
+1040,Python,Walk-in,Other,217,5,Joined
+516,Data Science,Referral,Navi Mumbai,398,2,Joined
+1349,Machine Learning,Instagram,Navi Mumbai,360,7,Not Joined
+1016,Machine Learning,Instagram,Mumbai,190,5,Joined
+769,Python,Walk-in,Thane,391,0,Not Joined
+1747,Data Science,Walk-in,Thane,76,7,Joined
+762,Python,Instagram,Other,167,8,Not Joined
+1247,Data Science,Walk-in,Pune,21,3,Joined
+1204,Python,Referral,Thane,349,7,Joined
+1468,Web Development,Walk-in,Nashik,437,5,Not Joined
+1984,Web Development,Instagram,Mumbai,407,1,Not Joined
+522,Python,Instagram,Thane,319,3,Not Joined
+23,Python,Referral,Thane,555,0,Not Joined
+357,Data Science,Referral,Mumbai,526,0,Not Joined
+1278,Machine Learning,Instagram,Navi Mumbai,336,5,Not Joined
+1313,Web Development,Walk-in,Other,440,4,Not Joined
+1683,Full Stack,Referral,Other,483,3,Not Joined
+341,Web Development,Referral,Navi Mumbai,165,6,Joined
+432,AI,Referral,Navi Mumbai,123,4,Joined
+474,Machine Learning,Walk-in,Navi Mumbai,230,8,Joined
+218,AI,Instagram,Navi Mumbai,46,6,Joined
+912,Python,Instagram,Thane,24,8,Joined
+1228,Python,Instagram,Nashik,328,5,Not Joined
+1597,Python,Instagram,Navi Mumbai,570,5,Not Joined
+1012,Machine Learning,Instagram,Thane,422,1,Not Joined
+1950,Web Development,Instagram,Pune,482,6,Not Joined
+94,Full Stack,Walk-in,Other,107,2,Joined
+1009,Python,Walk-in,Mumbai,24,3,Joined
+1071,Python,Walk-in,Thane,450,1,Not Joined
+1093,Full Stack,Instagram,Pune,514,3,Not Joined
+1915,Web Development,Referral,Navi Mumbai,492,5,Joined
+1309,Python,Instagram,Nashik,100,1,Not Joined
+697,Python,Walk-in,Navi Mumbai,552,5,Not Joined
+1828,Machine Learning,Instagram,Mumbai,499,1,Not Joined
+997,Machine Learning,Instagram,Mumbai,386,2,Not Joined
+154,Web Development,Referral,Navi Mumbai,566,3,Not Joined
+1100,Python,Instagram,Mumbai,253,8,Not Joined
+1719,Machine Learning,Instagram,Mumbai,387,5,Not Joined
+1998,Data Science,Instagram,Pune,253,7,Joined
+790,Machine Learning,Referral,Navi Mumbai,565,4,Not Joined
+581,Web Development,Instagram,Other,550,2,Not Joined
+704,Data Science,Instagram,Thane,145,3,Not Joined
+1213,Data Science,Instagram,Navi Mumbai,403,4,Not Joined
+1296,Python,Instagram,Mumbai,34,4,Joined
+1666,Machine Learning,Instagram,Pune,148,4,Not Joined
+1261,Python,Instagram,Mumbai,339,8,Not Joined
+488,Python,Referral,Navi Mumbai,318,1,Not Joined
+560,Full Stack,Walk-in,Other,16,7,Joined
+1142,Python,Referral,Mumbai,115,6,Joined
+1120,Data Science,Instagram,Mumbai,321,3,Not Joined
+802,Data Science,Referral,Mumbai,171,3,Joined
+513,Machine Learning,Instagram,Mumbai,48,5,Joined
+634,Web Development,Instagram,Nashik,153,4,Not Joined
+1922,Data Science,Instagram,Other,199,1,Not Joined
+1788,Full Stack,Instagram,Pune,549,6,Not Joined
+1546,Web Development,Instagram,Mumbai,151,6,Joined
+1151,AI,Walk-in,Navi Mumbai,283,7,Joined
+791,Data Science,Walk-in,Mumbai,589,6,Not Joined
+117,AI,Instagram,Other,292,8,Not Joined
+741,Web Development,Instagram,Thane,92,8,Joined
+1691,Data Science,Referral,Mumbai,585,1,Not Joined
+1082,Data Science,Referral,Mumbai,468,2,Not Joined
+831,Python,Instagram,Pune,180,2,Not Joined
+120,Web Development,Referral,Thane,141,8,Joined
+657,Python,Referral,Pune,156,8,Joined
+1908,Python,Instagram,Pune,158,4,Not Joined
+636,Web Development,Walk-in,Other,148,1,Not Joined
+370,Data Science,Walk-in,Mumbai,364,3,Not Joined
+269,Python,Instagram,Pune,177,8,Not Joined
+656,Data Science,Instagram,Mumbai,388,2,Not Joined
+936,Python,Instagram,Navi Mumbai,57,8,Joined
+823,Python,Walk-in,Navi Mumbai,86,1,Joined
+867,Data Science,Walk-in,Navi Mumbai,32,5,Joined
+47,Python,Instagram,Navi Mumbai,478,3,Not Joined
+1374,Web Development,Walk-in,Pune,572,0,Not Joined
+1709,Full Stack,Instagram,Thane,43,1,Not Joined
+992,Full Stack,Referral,Thane,425,2,Not Joined
+877,AI,Instagram,Thane,281,8,Not Joined
+774,Python,Instagram,Pune,420,6,Not Joined
+1220,Python,Walk-in,Mumbai,332,4,Not Joined
+2000,Python,Instagram,Mumbai,168,1,Not Joined
+5,Data Science,Instagram,Mumbai,295,8,Not Joined
+1004,AI,Walk-in,Navi Mumbai,454,2,Not Joined
+1724,Data Science,Instagram,Mumbai,504,4,Not Joined
+264,Web Development,Instagram,Navi Mumbai,525,1,Not Joined
+1570,Web Development,Referral,Other,341,8,Joined
+1831,Machine Learning,Instagram,Other,441,6,Not Joined
+444,Python,Referral,Navi Mumbai,366,1,Not Joined
+1003,Machine Learning,Instagram,Nashik,468,6,Not Joined
+1078,Full Stack,Instagram,Mumbai,272,2,Not Joined
+838,Python,Instagram,Navi Mumbai,398,5,Not Joined
+1791,Data Science,Instagram,Mumbai,196,0,Not Joined
+305,AI,Referral,Pune,484,7,Joined
+1366,Data Science,Walk-in,Other,193,7,Joined
+1558,Web Development,Instagram,Thane,170,8,Joined
+314,Machine Learning,Walk-in,Nashik,302,1,Not Joined
+150,Python,Referral,Pune,143,0,Not Joined
+1149,Machine Learning,Referral,Thane,171,4,Joined
+1214,AI,Walk-in,Pune,76,7,Joined
+575,Machine Learning,Instagram,Pune,132,8,Joined
+51,Machine Learning,Instagram,Other,157,5,Joined
+1553,AI,Walk-in,Other,453,4,Not Joined
+727,Data Science,Instagram,Other,518,7,Not Joined
+834,Data Science,Instagram,Mumbai,471,2,Not Joined
+1378,Web Development,Instagram,Navi Mumbai,343,2,Not Joined
+1116,Full Stack,Referral,Thane,524,4,Not Joined
+1167,AI,Referral,Mumbai,526,7,Joined
+471,Data Science,Instagram,Other,431,2,Not Joined
+972,Machine Learning,Instagram,Nashik,163,4,Not Joined
+654,AI,Instagram,Pune,415,0,Not Joined
+400,AI,Walk-in,Mumbai,296,1,Not Joined
+512,Web Development,Referral,Navi Mumbai,117,4,Joined
+321,Web Development,Referral,Thane,441,2,Not Joined
+20,Python,Walk-in,Mumbai,20,6,Joined
+685,Machine Learning,Instagram,Pune,438,6,Not Joined
+36,AI,Instagram,Other,334,7,Not Joined
+903,Data Science,Instagram,Mumbai,324,2,Not Joined
+1779,Python,Walk-in,Pune,15,1,Joined
+828,Python,Instagram,Mumbai,41,8,Joined
+1854,AI,Referral,Nashik,177,5,Joined
+408,Data Science,Instagram,Mumbai,227,4,Not Joined
+921,Machine Learning,Instagram,Other,219,0,Not Joined
+538,Python,Instagram,Thane,87,1,Not Joined
+759,Machine Learning,Walk-in,Navi Mumbai,325,8,Joined
+1905,AI,Referral,Mumbai,431,1,Not Joined
+1063,AI,Walk-in,Navi Mumbai,146,7,Joined
+1200,Data Science,Instagram,Mumbai,390,5,Not Joined
+246,Machine Learning,Walk-in,Other,490,8,Not Joined
+1417,Data Science,Instagram,Navi Mumbai,540,7,Not Joined
+1128,Web Development,Instagram,Mumbai,583,2,Not Joined
+785,Data Science,Referral,Navi Mumbai,312,6,Joined
+1743,AI,Referral,Pune,89,0,Joined
+490,Machine Learning,Instagram,Thane,442,5,Not Joined
+155,Machine Learning,Instagram,Mumbai,122,5,Joined
+962,Full Stack,Instagram,Mumbai,183,2,Not Joined
+854,Machine Learning,Referral,Navi Mumbai,229,3,Joined
+1312,Machine Learning,Walk-in,Thane,357,8,Joined
+626,Python,Referral,Thane,504,2,Not Joined
+686,Full Stack,Instagram,Navi Mumbai,26,7,Joined
+1562,Python,Referral,Other,468,7,Joined
+570,Python,Referral,Nashik,84,8,Joined
+1909,Python,Walk-in,Mumbai,526,7,Not Joined
+18,Web Development,Referral,Nashik,216,2,Joined
+128,Machine Learning,Instagram,Other,239,7,Not Joined
+1347,Python,Instagram,Mumbai,86,4,Joined
+1280,Web Development,Referral,Navi Mumbai,385,3,Not Joined
+1969,Python,Walk-in,Other,454,3,Not Joined
+928,Web Development,Referral,Mumbai,354,6,Joined
+981,Python,Instagram,Other,423,3,Not Joined
+1965,Full Stack,Instagram,Navi Mumbai,23,3,Joined
+191,Data Science,Instagram,Pune,403,0,Not Joined
+1140,Full Stack,Instagram,Other,275,7,Not Joined
+993,Python,Walk-in,Navi Mumbai,109,5,Joined
+1956,Machine Learning,Referral,Thane,320,7,Joined
+1657,Full Stack,Instagram,Thane,545,8,Not Joined
+607,Python,Instagram,Pune,197,2,Not Joined
+181,Python,Instagram,Navi Mumbai,516,8,Not Joined
+302,Web Development,Walk-in,Other,240,1,Not Joined
+497,Full Stack,Walk-in,Navi Mumbai,297,1,Not Joined
+1721,Data Science,Instagram,Mumbai,91,0,Not Joined
+1710,Full Stack,Referral,Other,570,4,Not Joined
+1888,Python,Walk-in,Other,585,2,Not Joined
+1992,Data Science,Instagram,Navi Mumbai,438,1,Not Joined
+518,AI,Instagram,Nashik,49,2,Not Joined
+1985,Data Science,Referral,Mumbai,544,0,Not Joined
+1070,Python,Walk-in,Mumbai,162,6,Joined
+477,Data Science,Instagram,Navi Mumbai,253,2,Not Joined
+158,AI,Instagram,Nashik,464,5,Not Joined
+1244,AI,Walk-in,Other,56,8,Joined
+1196,Machine Learning,Walk-in,Pune,525,8,Not Joined
+17,Python,Instagram,Nashik,220,6,Not Joined
+1536,Data Science,Instagram,Mumbai,335,1,Not Joined
+1073,Data Science,Instagram,Navi Mumbai,454,7,Not Joined
+1972,AI,Walk-in,Mumbai,52,4,Joined
+547,Data Science,Instagram,Mumbai,133,3,Not Joined
+1540,Web Development,Instagram,Navi Mumbai,559,2,Not Joined
+659,Full Stack,Instagram,Mumbai,373,5,Not Joined
+1626,Full Stack,Instagram,Pune,295,2,Not Joined
+1020,Data Science,Referral,Nashik,285,1,Not Joined
+1663,Machine Learning,Instagram,Pune,338,5,Not Joined
+1505,Python,Referral,Navi Mumbai,378,6,Joined
+960,AI,Referral,Thane,279,5,Joined
+1882,Machine Learning,Walk-in,Thane,129,0,Not Joined
+284,Data Science,Instagram,Mumbai,398,8,Not Joined
+798,Full Stack,Walk-in,Pune,109,0,Not Joined
+1627,Python,Instagram,Navi Mumbai,505,5,Not Joined
+226,Python,Instagram,Thane,460,2,Not Joined
+27,Data Science,Walk-in,Navi Mumbai,475,2,Not Joined
+1771,Web Development,Walk-in,Thane,8,6,Joined
+438,AI,Instagram,Pune,208,3,Not Joined
+1949,Python,Instagram,Thane,570,6,Not Joined
+1389,Machine Learning,Instagram,Thane,10,6,Joined
+230,Full Stack,Instagram,Mumbai,309,6,Not Joined
+38,Data Science,Instagram,Pune,309,6,Not Joined
+750,Full Stack,Walk-in,Pune,457,0,Not Joined
+1046,Full Stack,Walk-in,Thane,520,2,Not Joined
+1399,Full Stack,Instagram,Navi Mumbai,369,0,Not Joined
+470,Machine Learning,Walk-in,Nashik,240,0,Not Joined
+1693,Python,Referral,Thane,71,0,Joined
+1968,Python,Instagram,Mumbai,26,4,Joined
+688,Python,Instagram,Mumbai,83,1,Not Joined
+1844,Full Stack,Instagram,Mumbai,37,3,Joined
+640,Python,Walk-in,Pune,348,0,Not Joined
+1713,AI,Walk-in,Navi Mumbai,165,5,Joined
+1219,Full Stack,Walk-in,Mumbai,501,1,Not Joined
+1159,Machine Learning,Referral,Navi Mumbai,406,3,Joined
+1416,Machine Learning,Walk-in,Navi Mumbai,6,5,Joined
+1528,Python,Referral,Mumbai,462,3,Not Joined
+1656,Machine Learning,Instagram,Mumbai,271,7,Joined
+1301,Data Science,Instagram,Pune,317,1,Not Joined
+1823,Full Stack,Referral,Thane,342,0,Not Joined
+801,AI,Referral,Mumbai,303,0,Not Joined
+1604,Python,Instagram,Thane,94,2,Not Joined
+161,Python,Walk-in,Navi Mumbai,79,3,Joined
+957,Web Development,Walk-in,Navi Mumbai,330,5,Joined
+1187,Full Stack,Instagram,Thane,18,1,Not Joined
+822,Data Science,Instagram,Mumbai,536,2,Not Joined
+1682,Machine Learning,Instagram,Navi Mumbai,557,2,Not Joined
+878,Full Stack,Instagram,Thane,69,4,Joined
+914,Web Development,Referral,Mumbai,134,2,Joined
+153,Data Science,Walk-in,Thane,443,2,Not Joined
+1871,AI,Instagram,Mumbai,262,4,Not Joined
+1777,Full Stack,Referral,Thane,385,7,Joined
+510,AI,Referral,Other,216,3,Joined
+1136,Data Science,Walk-in,Navi Mumbai,87,3,Joined
+1251,AI,Walk-in,Navi Mumbai,214,8,Joined
+1684,AI,Instagram,Mumbai,593,0,Not Joined
+104,Web Development,Walk-in,Mumbai,186,5,Joined
+1446,Data Science,Walk-in,Mumbai,329,6,Joined
+1444,Web Development,Referral,Other,572,0,Not Joined
+587,Data Science,Instagram,Navi Mumbai,597,3,Not Joined
+1769,Python,Instagram,Mumbai,415,8,Not Joined
+1144,Full Stack,Walk-in,Pune,162,5,Joined
+54,Machine Learning,Referral,Thane,61,6,Joined
+152,Python,Instagram,Mumbai,278,6,Not Joined
+404,AI,Instagram,Navi Mumbai,145,5,Joined
+1943,AI,Instagram,Mumbai,489,8,Not Joined
+208,Full Stack,Referral,Navi Mumbai,218,5,Joined
+1895,Full Stack,Walk-in,Navi Mumbai,212,7,Joined
+1123,Machine Learning,Instagram,Mumbai,314,7,Not Joined
+1891,Data Science,Referral,Thane,546,0,Not Joined
+9,Full Stack,Instagram,Thane,391,3,Not Joined
+1015,AI,Walk-in,Mumbai,108,5,Joined
+1907,Machine Learning,Walk-in,Navi Mumbai,424,5,Not Joined
+1061,Machine Learning,Instagram,Other,386,0,Not Joined
+453,Web Development,Walk-in,Pune,212,0,Not Joined
+254,Python,Referral,Navi Mumbai,254,2,Joined
+1328,AI,Walk-in,Mumbai,542,0,Not Joined
+897,Python,Walk-in,Mumbai,539,1,Not Joined
+1734,Web Development,Walk-in,Navi Mumbai,485,2,Not Joined
+881,Python,Instagram,Mumbai,142,3,Not Joined
+1596,Full Stack,Walk-in,Navi Mumbai,27,2,Joined
+1889,AI,Walk-in,Pune,73,5,Joined
+624,Web Development,Referral,Thane,507,4,Not Joined
+346,Full Stack,Walk-in,Navi Mumbai,117,4,Joined
+1703,Python,Instagram,Thane,460,7,Not Joined
+263,Data Science,Referral,Navi Mumbai,62,1,Joined
+1635,Machine Learning,Instagram,Mumbai,289,2,Not Joined
+1322,Data Science,Instagram,Mumbai,111,6,Joined
+1439,Python,Referral,Mumbai,463,2,Not Joined
+151,Machine Learning,Instagram,Mumbai,233,8,Not Joined
+473,Data Science,Referral,Mumbai,167,7,Joined
+641,Data Science,Instagram,Other,391,1,Not Joined
+1983,Web Development,Instagram,Other,575,5,Not Joined
+1883,Full Stack,Referral,Navi Mumbai,45,8,Joined
+551,Web Development,Instagram,Other,315,3,Not Joined
+1780,AI,Referral,Mumbai,348,6,Joined
+929,Full Stack,Referral,Thane,548,7,Joined
+489,Machine Learning,Walk-in,Pune,225,0,Not Joined
+1812,AI,Instagram,Other,521,0,Not Joined
+1172,Machine Learning,Instagram,Thane,406,7,Not Joined
+147,Full Stack,Instagram,Mumbai,508,2,Not Joined
+1705,Web Development,Referral,Other,136,7,Joined
+1929,Full Stack,Walk-in,Thane,453,3,Not Joined
+403,Web Development,Instagram,Mumbai,134,2,Not Joined
+955,Web Development,Referral,Navi Mumbai,449,7,Joined
+1878,Web Development,Referral,Thane,469,5,Joined
+660,Full Stack,Walk-in,Thane,564,8,Not Joined
+1373,Machine Learning,Instagram,Navi Mumbai,343,5,Not Joined
+464,Full Stack,Walk-in,Mumbai,589,6,Not Joined
+1350,Data Science,Instagram,Thane,277,3,Not Joined
+187,AI,Referral,Mumbai,71,5,Joined
+1148,Full Stack,Walk-in,Nashik,45,5,Joined
+1225,Web Development,Instagram,Navi Mumbai,366,0,Not Joined
+609,Web Development,Walk-in,Other,14,2,Joined
+144,Python,Instagram,Pune,218,7,Not Joined
+752,Machine Learning,Walk-in,Navi Mumbai,315,0,Not Joined
+1535,Web Development,Instagram,Mumbai,497,5,Not Joined
+982,AI,Instagram,Mumbai,89,6,Joined
+198,Machine Learning,Referral,Mumbai,420,0,Not Joined
+1634,AI,Instagram,Mumbai,471,6,Not Joined
+884,Data Science,Instagram,Mumbai,550,3,Not Joined
+280,AI,Instagram,Navi Mumbai,328,3,Not Joined
+294,Python,Walk-in,Other,262,5,Joined
+1824,AI,Instagram,Thane,99,8,Joined
+401,Data Science,Instagram,Mumbai,349,6,Not Joined
+123,Python,Referral,Thane,324,1,Not Joined
+1208,Web Development,Walk-in,Navi Mumbai,468,2,Not Joined
+203,Data Science,Instagram,Mumbai,287,7,Not Joined
+1463,Data Science,Walk-in,Mumbai,421,4,Not Joined
+836,Web Development,Referral,Mumbai,544,4,Not Joined
+247,Web Development,Instagram,Mumbai,494,4,Not Joined
+1440,Full Stack,Referral,Pune,74,7,Joined
+1754,Python,Walk-in,Pune,494,7,Not Joined
+1902,Data Science,Instagram,Navi Mumbai,292,0,Not Joined
+1708,Python,Instagram,Mumbai,486,5,Not Joined
+1881,Full Stack,Walk-in,Mumbai,99,2,Joined
+1154,Full Stack,Instagram,Pune,13,6,Joined
+1662,Web Development,Walk-in,Mumbai,151,3,Joined
+1427,Data Science,Walk-in,Other,310,4,Not Joined
+385,AI,Instagram,Nashik,107,8,Joined
+1759,Data Science,Instagram,Navi Mumbai,354,4,Not Joined
+855,Python,Instagram,Thane,586,4,Not Joined
+1590,AI,Instagram,Thane,480,2,Not Joined
+220,AI,Instagram,Mumbai,210,1,Not Joined
+642,Python,Instagram,Navi Mumbai,477,4,Not Joined
+2,Machine Learning,Instagram,Pune,17,5,Joined
+113,Machine Learning,Instagram,Mumbai,113,4,Joined
+699,Data Science,Referral,Mumbai,174,2,Joined
+1916,AI,Instagram,Mumbai,135,6,Joined
+952,Full Stack,Walk-in,Mumbai,119,1,Not Joined
+1649,AI,Walk-in,Thane,175,4,Joined
+1637,Python,Referral,Thane,104,5,Joined
+1886,Web Development,Referral,Navi Mumbai,475,7,Joined
+1411,Python,Instagram,Thane,191,3,Not Joined
+1410,Machine Learning,Instagram,Navi Mumbai,333,4,Not Joined
+1534,Python,Instagram,Pune,21,8,Joined
+1292,Data Science,Referral,Mumbai,573,7,Joined
+1809,Data Science,Instagram,Thane,517,8,Not Joined
+442,Machine Learning,Walk-in,Pune,411,3,Not Joined
+1521,Data Science,Instagram,Pune,419,1,Not Joined
+1137,Machine Learning,Walk-in,Thane,61,1,Joined
+1716,Machine Learning,Instagram,Navi Mumbai,532,2,Not Joined
+1257,Python,Walk-in,Mumbai,57,7,Joined
+1864,Web Development,Instagram,Navi Mumbai,142,3,Not Joined
+1632,Python,Instagram,Thane,517,8,Not Joined
+1696,Data Science,Instagram,Navi Mumbai,474,4,Not Joined
+1398,Python,Referral,Navi Mumbai,384,5,Joined
+664,Python,Walk-in,Pune,481,3,Not Joined
+1836,Full Stack,Instagram,Thane,545,5,Not Joined
+1258,Web Development,Instagram,Navi Mumbai,379,5,Not Joined
+1774,Machine Learning,Walk-in,Thane,41,6,Joined
+1701,Machine Learning,Walk-in,Mumbai,101,7,Joined
+318,Data Science,Instagram,Mumbai,423,0,Not Joined
+649,AI,Instagram,Nashik,117,6,Joined
+1435,Data Science,Walk-in,Thane,537,1,Not Joined
+1480,Web Development,Instagram,Navi Mumbai,53,0,Not Joined
+710,Full Stack,Instagram,Thane,291,5,Not Joined
+1383,Machine Learning,Instagram,Mumbai,476,2,Not Joined
+1283,Full Stack,Referral,Mumbai,113,7,Joined
+973,AI,Referral,Navi Mumbai,542,6,Joined
+628,AI,Walk-in,Navi Mumbai,489,7,Joined
+633,Web Development,Instagram,Pune,232,5,Not Joined
+1307,AI,Instagram,Navi Mumbai,484,5,Not Joined
+1401,Data Science,Instagram,Mumbai,225,0,Not Joined
+1409,Full Stack,Instagram,Navi Mumbai,14,5,Joined
+1249,Machine Learning,Referral,Navi Mumbai,432,2,Not Joined
+1953,Full Stack,Referral,Pune,57,6,Joined
+1255,Full Stack,Instagram,Nashik,108,6,Joined
+1497,Full Stack,Referral,Thane,50,5,Joined
+1372,Data Science,Walk-in,Navi Mumbai,118,5,Joined
+1530,Web Development,Instagram,Mumbai,477,8,Not Joined
+1664,Web Development,Instagram,Thane,146,3,Not Joined
+1355,Web Development,Instagram,Navi Mumbai,353,1,Not Joined
+1926,Data Science,Instagram,Thane,431,1,Not Joined
+1901,Full Stack,Instagram,Thane,81,4,Joined
+1644,Full Stack,Instagram,Navi Mumbai,475,2,Not Joined
+1849,Machine Learning,Walk-in,Navi Mumbai,496,8,Not Joined
+796,Machine Learning,Walk-in,Navi Mumbai,561,3,Not Joined
+646,Machine Learning,Instagram,Thane,83,0,Not Joined
+1013,Machine Learning,Instagram,Navi Mumbai,314,2,Not Joined
+1840,Python,Walk-in,Thane,349,5,Joined
+557,Data Science,Walk-in,Thane,229,8,Joined
+682,Python,Referral,Mumbai,138,1,Joined
+578,Machine Learning,Walk-in,Mumbai,531,7,Not Joined
+1110,Data Science,Walk-in,Other,562,6,Not Joined
+1267,Python,Instagram,Mumbai,526,8,Not Joined
+1723,Python,Referral,Pune,66,4,Joined
+1184,Machine Learning,Instagram,Other,93,0,Not Joined
+525,AI,Referral,Pune,271,6,Joined
+1060,Full Stack,Referral,Navi Mumbai,582,8,Joined
+541,Machine Learning,Walk-in,Mumbai,204,2,Joined
+1195,Data Science,Instagram,Mumbai,283,1,Not Joined
+1679,Data Science,Referral,Thane,568,4,Not Joined
+749,Machine Learning,Referral,Navi Mumbai,296,8,Joined
+1852,AI,Instagram,Other,33,7,Joined
+1431,Web Development,Walk-in,Thane,578,5,Not Joined
+485,Full Stack,Instagram,Mumbai,505,0,Not Joined
+1758,Web Development,Instagram,Navi Mumbai,490,1,Not Joined
+96,Web Development,Referral,Navi Mumbai,105,5,Joined
+1021,Full Stack,Instagram,Thane,257,0,Not Joined
+564,Data Science,Instagram,Mumbai,224,4,Not Joined
+1265,Data Science,Referral,Other,109,4,Joined
+743,AI,Instagram,Mumbai,400,7,Not Joined
+864,Web Development,Walk-in,Navi Mumbai,524,7,Not Joined
+1599,Data Science,Instagram,Thane,63,2,Not Joined
+1715,Data Science,Referral,Thane,204,5,Joined
+1485,Python,Walk-in,Thane,149,1,Not Joined
+892,Machine Learning,Walk-in,Mumbai,337,2,Not Joined
+1578,Full Stack,Instagram,Other,246,2,Not Joined
+1039,Data Science,Instagram,Thane,564,4,Not Joined
+207,Data Science,Instagram,Thane,51,2,Not Joined
+393,Python,Instagram,Thane,236,4,Not Joined
+795,Data Science,Instagram,Mumbai,172,3,Not Joined
+871,Python,Referral,Navi Mumbai,108,4,Joined
+398,Web Development,Instagram,Mumbai,443,3,Not Joined
+767,AI,Walk-in,Nashik,46,6,Joined
+1842,Web Development,Instagram,Mumbai,272,1,Not Joined
+1242,AI,Instagram,Navi Mumbai,415,4,Not Joined
+1029,Python,Walk-in,Thane,503,7,Not Joined
+1793,Web Development,Walk-in,Other,584,7,Not Joined
+643,Python,Referral,Nashik,279,8,Joined
+1892,Web Development,Walk-in,Thane,589,6,Not Joined
+613,Full Stack,Instagram,Navi Mumbai,453,2,Not Joined
+1763,Data Science,Walk-in,Other,311,7,Joined
+961,Data Science,Instagram,Navi Mumbai,513,2,Not Joined
+1571,Full Stack,Instagram,Other,476,3,Not Joined
+726,AI,Instagram,Mumbai,376,3,Not Joined
+684,Full Stack,Instagram,Mumbai,394,2,Not Joined
+99,Data Science,Referral,Mumbai,467,2,Not Joined
+805,Web Development,Walk-in,Pune,11,7,Joined
+1752,Python,Referral,Pune,24,5,Joined
+1598,Data Science,Walk-in,Thane,239,7,Joined
+407,Python,Instagram,Other,288,6,Not Joined
+503,Python,Walk-in,Mumbai,38,1,Joined
+1072,Python,Walk-in,Thane,307,8,Joined
+1057,AI,Walk-in,Navi Mumbai,446,1,Not Joined
+930,Python,Instagram,Other,110,8,Not Joined
+780,Full Stack,Instagram,Mumbai,60,3,Not Joined
+201,Full Stack,Referral,Pune,348,4,Joined
+135,Machine Learning,Walk-in,Thane,419,1,Not Joined
+1052,Web Development,Instagram,Pune,480,8,Not Joined
+41,Data Science,Referral,Nashik,94,4,Joined
+1018,Full Stack,Instagram,Navi Mumbai,214,4,Not Joined
+231,AI,Walk-in,Thane,358,3,Joined
+1514,Data Science,Referral,Thane,543,4,Not Joined
+1797,AI,Walk-in,Mumbai,440,2,Not Joined
+379,AI,Instagram,Mumbai,26,5,Joined
+289,Python,Instagram,Navi Mumbai,463,5,Not Joined
+419,Full Stack,Instagram,Navi Mumbai,244,1,Not Joined
+1699,Machine Learning,Referral,Other,316,8,Joined
+392,Web Development,Instagram,Navi Mumbai,94,1,Not Joined
+593,Data Science,Walk-in,Navi Mumbai,514,2,Not Joined
+1523,Python,Instagram,Thane,164,6,Not Joined
+1163,Python,Instagram,Navi Mumbai,304,7,Not Joined
+1087,Full Stack,Instagram,Pune,311,1,Not Joined
+1496,Full Stack,Instagram,Navi Mumbai,297,0,Not Joined
+648,Full Stack,Walk-in,Mumbai,562,7,Not Joined
+1153,Full Stack,Walk-in,Other,404,6,Joined
+1368,Machine Learning,Instagram,Navi Mumbai,507,8,Not Joined
+521,Full Stack,Walk-in,Nashik,447,5,Not Joined
+1863,Data Science,Instagram,Mumbai,570,0,Not Joined
+65,Python,Instagram,Nashik,77,0,Not Joined
+1837,Data Science,Referral,Nashik,148,4,Joined
+15,Data Science,Walk-in,Thane,165,1,Joined
+1181,Machine Learning,Instagram,Navi Mumbai,130,4,Joined
+1065,Web Development,Walk-in,Thane,88,7,Joined
+493,Python,Referral,Thane,524,7,Joined
+380,Python,Referral,Navi Mumbai,481,7,Joined
+188,Full Stack,Referral,Thane,400,3,Not Joined
+764,AI,Instagram,Mumbai,169,7,Joined
+217,Python,Referral,Mumbai,120,7,Joined
+792,Full Stack,Referral,Other,344,7,Joined
+1077,Python,Referral,Thane,7,1,Joined
+879,Data Science,Walk-in,Navi Mumbai,192,8,Joined
+338,AI,Instagram,Other,550,8,Not Joined
+1773,Machine Learning,Instagram,Mumbai,114,6,Joined
+720,AI,Instagram,Other,142,5,Joined
+1749,AI,Instagram,Other,477,6,Not Joined
+296,Web Development,Instagram,Mumbai,353,6,Not Joined
+1726,Data Science,Referral,Thane,16,5,Joined
+1017,Data Science,Walk-in,Mumbai,132,6,Joined
+1276,Data Science,Referral,Mumbai,105,1,Joined
+1751,Web Development,Referral,Mumbai,279,8,Joined
+1486,Python,Walk-in,Other,370,6,Not Joined
+456,Web Development,Instagram,Mumbai,508,6,Not Joined
+1997,Machine Learning,Instagram,Navi Mumbai,424,5,Not Joined
+816,Web Development,Referral,Other,218,0,Not Joined
+1887,Data Science,Referral,Thane,515,8,Joined
+270,Python,Walk-in,Other,238,1,Not Joined
+996,Data Science,Referral,Nashik,136,1,Joined
+202,Data Science,Instagram,Mumbai,266,6,Not Joined
+162,Full Stack,Walk-in,Mumbai,299,2,Not Joined
+1580,Web Development,Instagram,Navi Mumbai,547,6,Not Joined
+730,Data Science,Instagram,Mumbai,137,4,Joined
+402,Machine Learning,Instagram,Navi Mumbai,432,8,Not Joined
+703,Python,Instagram,Thane,568,8,Not Joined
+1501,Web Development,Instagram,Navi Mumbai,143,0,Not Joined
+1846,Python,Walk-in,Mumbai,218,1,Not Joined
+1796,Data Science,Walk-in,Pune,63,2,Joined
+1130,Python,Referral,Nashik,53,0,Joined
+566,Full Stack,Instagram,Nashik,539,6,Not Joined
+1414,Data Science,Instagram,Mumbai,446,6,Not Joined
+1022,Python,Instagram,Navi Mumbai,23,7,Joined
+1026,Web Development,Instagram,Navi Mumbai,240,0,Not Joined
+1412,Data Science,Instagram,Mumbai,547,1,Not Joined
+1896,AI,Referral,Mumbai,217,3,Joined
+1586,Data Science,Instagram,Mumbai,395,1,Not Joined
+1105,Machine Learning,Instagram,Navi Mumbai,92,4,Joined
+206,Data Science,Referral,Navi Mumbai,294,6,Joined
+35,Machine Learning,Walk-in,Mumbai,173,8,Joined
+776,Data Science,Instagram,Pune,420,5,Not Joined
+509,Machine Learning,Referral,Thane,122,0,Joined
+1452,Full Stack,Walk-in,Mumbai,502,8,Not Joined
+1479,AI,Instagram,Pune,494,0,Not Joined
+1971,Data Science,Referral,Pune,554,0,Not Joined
+1391,Python,Instagram,Mumbai,207,1,Not Joined
+92,AI,Referral,Navi Mumbai,441,4,Joined
+1364,Full Stack,Instagram,Thane,150,0,Not Joined
+898,Machine Learning,Instagram,Mumbai,500,4,Not Joined
+565,Python,Instagram,Mumbai,445,8,Not Joined
+1370,Python,Walk-in,Mumbai,524,0,Not Joined
+777,Python,Instagram,Mumbai,30,6,Joined
+242,Machine Learning,Instagram,Navi Mumbai,480,2,Not Joined
+14,Python,Instagram,Mumbai,108,0,Not Joined
+316,Full Stack,Instagram,Mumbai,380,5,Not Joined
+601,Data Science,Walk-in,Mumbai,330,5,Joined
+388,Data Science,Walk-in,Mumbai,571,6,Not Joined
+1298,Data Science,Instagram,Thane,292,0,Not Joined
+167,Python,Walk-in,Mumbai,564,6,Not Joined
+841,Data Science,Instagram,Other,445,8,Not Joined
+21,Full Stack,Referral,Navi Mumbai,502,5,Joined
+647,Full Stack,Referral,Thane,206,5,Joined
+1843,Web Development,Instagram,Mumbai,173,6,Joined
+1509,Full Stack,Referral,Mumbai,92,1,Joined
+1155,Full Stack,Instagram,Thane,17,0,Not Joined
+1529,AI,Referral,Navi Mumbai,84,4,Joined
+832,Web Development,Walk-in,Thane,549,3,Not Joined
+1268,Web Development,Walk-in,Navi Mumbai,500,5,Not Joined
+1591,Full Stack,Referral,Navi Mumbai,468,5,Joined
+1900,AI,Referral,Navi Mumbai,337,5,Joined
+563,Data Science,Instagram,Nashik,456,3,Not Joined
+1952,Python,Referral,Mumbai,13,4,Joined
+687,Full Stack,Instagram,Mumbai,129,2,Not Joined
+958,Data Science,Referral,Thane,363,5,Joined
+190,Python,Walk-in,Thane,241,2,Not Joined
+1807,Full Stack,Instagram,Navi Mumbai,127,8,Joined
+976,Python,Instagram,Navi Mumbai,51,2,Not Joined
+700,Web Development,Referral,Other,555,2,Not Joined
+1500,Machine Learning,Walk-in,Thane,421,3,Not Joined
+1706,Data Science,Referral,Mumbai,125,3,Joined
+511,Full Stack,Instagram,Mumbai,422,2,Not Joined
+1083,Web Development,Instagram,Pune,63,4,Joined
+475,Web Development,Walk-in,Thane,234,6,Joined
+1585,Machine Learning,Instagram,Navi Mumbai,388,4,Not Joined
+857,Data Science,Instagram,Mumbai,173,1,Not Joined
+748,Web Development,Instagram,Mumbai,274,8,Not Joined
+253,Machine Learning,Walk-in,Navi Mumbai,371,3,Not Joined
+22,Data Science,Walk-in,Mumbai,336,5,Joined
+1338,Full Stack,Referral,Thane,55,1,Joined
+460,Data Science,Instagram,Navi Mumbai,448,3,Not Joined
+1185,Data Science,Walk-in,Pune,359,8,Joined
+277,AI,Walk-in,Navi Mumbai,543,6,Not Joined
+956,Python,Walk-in,Thane,449,2,Not Joined
+1216,Python,Instagram,Thane,287,6,Not Joined
+386,AI,Walk-in,Thane,400,7,Joined
+806,AI,Referral,Navi Mumbai,468,4,Joined
+1438,AI,Walk-in,Pune,143,5,Joined
+1516,Data Science,Referral,Pune,78,5,Joined
+344,Web Development,Instagram,Pune,13,3,Not Joined
+770,AI,Walk-in,Navi Mumbai,142,5,Joined
+1333,Python,Instagram,Mumbai,190,7,Joined
+1686,Machine Learning,Walk-in,Pune,568,0,Not Joined
+131,Web Development,Instagram,Mumbai,104,7,Joined
+1688,Web Development,Instagram,Other,416,7,Not Joined
+872,Python,Referral,Mumbai,430,3,Not Joined
+1124,AI,Instagram,Navi Mumbai,296,6,Not Joined
+1397,Web Development,Referral,Mumbai,17,1,Joined
+88,Full Stack,Walk-in,Thane,138,1,Not Joined
+1483,Web Development,Instagram,Navi Mumbai,438,8,Not Joined
+331,Python,Instagram,Mumbai,565,8,Not Joined
+1239,Machine Learning,Walk-in,Mumbai,191,7,Joined
+467,Python,Instagram,Mumbai,406,5,Not Joined
+122,Machine Learning,Walk-in,Navi Mumbai,231,1,Not Joined
+1639,Machine Learning,Instagram,Mumbai,392,8,Not Joined
+1045,Machine Learning,Walk-in,Thane,77,4,Joined
+1725,Full Stack,Instagram,Mumbai,46,4,Joined
+1096,Data Science,Walk-in,Navi Mumbai,275,8,Joined
+1131,AI,Referral,Thane,491,5,Joined
+1295,AI,Referral,Pune,588,5,Joined
+861,AI,Referral,Thane,18,4,Joined
+1460,Full Stack,Walk-in,Other,414,5,Not Joined
+1127,Data Science,Walk-in,Navi Mumbai,342,4,Joined

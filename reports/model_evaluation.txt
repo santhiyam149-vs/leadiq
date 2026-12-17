@@ -1,0 +1,35 @@
+LEADIQ MODEL EVALUATION
+=======================
+
+Dataset: 2,000 synthetic enquiries
+Split: 70% training, 15% validation, 15% testing
+Target: Joined
+
+MODEL COMPARISON
+              model  validation_accuracy  threshold
+      Random Forest             0.960000       0.41
+        Extra Trees             0.946667       0.48
+Logistic Regression             0.943333       0.39
+
+Selected model: Random Forest
+Selected threshold: 0.41
+
+FINAL TEST RESULTS
+Accuracy: 0.9233
+Precision: 0.8828
+Recall: 0.9339
+F1 Score: 0.9076
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+  Not Joined       0.95      0.92      0.93       179
+      Joined       0.88      0.93      0.91       121
+
+    accuracy                           0.92       300
+   macro avg       0.92      0.93      0.92       300
+weighted avg       0.92      0.92      0.92       300
+
+CONFUSION MATRIX
+[[164  15]
+ [  8 113]]
