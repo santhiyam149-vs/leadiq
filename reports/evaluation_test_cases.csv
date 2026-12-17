@@ -12,10 +12,10 @@ test_case,course,source,location,response_time_minutes,follow_ups,actual_outcome
 11,Full Stack,Instagram,Mumbai,373,5,Not Joined,Not Joined,Yes,1,Low,Follow up in 3 days
 12,Python,Instagram,Nashik,220,6,Not Joined,Not Joined,Yes,8,Low,Follow up in 3 days
 13,Full Stack,Instagram,Mumbai,244,8,Not Joined,Not Joined,Yes,10,Low,Follow up in 3 days
-14,Web Development,Instagram,Other,156,7,Not Joined,Joined,No,45,Medium,Send fee details
+14,Web Development,Instagram,Other,156,7,Not Joined,Not Joined,Yes,45,Medium,Send fee details
 15,Full Stack,Instagram,Thane,582,3,Not Joined,Not Joined,Yes,3,Low,Follow up in 3 days
 16,Data Science,Walk-in,Pune,63,2,Joined,Joined,Yes,85,High,Call today
 17,Python,Instagram,Thane,47,2,Not Joined,Not Joined,Yes,16,Low,Follow up in 3 days
-18,Machine Learning,Referral,Thane,580,5,Joined,Joined,Yes,48,Medium,Send fee details
+18,Machine Learning,Referral,Thane,580,5,Joined,Not Joined,No,48,Medium,Send fee details
 19,Data Science,Walk-in,Mumbai,391,3,Not Joined,Not Joined,Yes,38,Low,Follow up in 3 days
 20,Machine Learning,Instagram,Mumbai,151,1,Not Joined,Not Joined,Yes,15,Low,Follow up in 3 days

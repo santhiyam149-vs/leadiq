@@ -95,7 +95,7 @@ location_score = np.array([location_effect[x] for x in location])
 # Faster response time increases the chance of joining
 response_score = -0.004 * response_time_minutes
 
-# Follow-ups help, but the benefit gradually reduces
+# Follow-ups help linearly up to 5, after which the benefit is capped.
 followup_score = 0.30 * np.minimum(follow_ups, 5)
 
 # -----------------------------

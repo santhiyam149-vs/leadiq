@@ -1,11 +1,15 @@
 
+import logging
+from pathlib import Path
+
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel, Field
+from fastapi.responses import FileResponse
+from pydantic import BaseModel, Field, StrictInt
 
 from app.scoring import score_enquiry
 
+logger = logging.getLogger("leadiq.api")
 
-# Create FastAPI application
 app = FastAPI(
     title="LeadIQ API",
     description="AI-powered coaching enquiry lead scoring system",
@@ -13,18 +17,14 @@ app = FastAPI(
 )
 
 
-# Input schema
 class EnquiryRequest(BaseModel):
-
     course: str
     source: str
     location: str
+    response_time_minutes: StrictInt = Field(ge=5, le=600)
+    follow_ups: StrictInt = Field(ge=0, le=8)
 
-    response_time_minutes: int = Field(gt=0)
-    follow_ups: int = Field(ge=0)
 
-
-# Output schema
 class ReasonResponse(BaseModel):
     feature: str | None
     type: str
@@ -32,7 +32,6 @@ class ReasonResponse(BaseModel):
 
 
 class PredictionResponse(BaseModel):
-
     lead_score: int
     joining_probability: float
     prediction: str
@@ -41,7 +40,6 @@ class PredictionResponse(BaseModel):
     next_action: str
 
 
-# Home endpoint
 @app.get("/")
 def home():
     return {
@@ -50,30 +48,33 @@ def home():
     }
 
 
-# Lead prediction endpoint
+@app.get("/dashboard")
+def dashboard():
+    html_file = Path(__file__).parent / "static" / "index.html"
+    if not html_file.exists():
+        logger.error("Dashboard HTML file not found at %s", html_file)
+        raise HTTPException(
+            status_code=404,
+            detail="Dashboard page is unavailable."
+        )
+    return FileResponse(html_file)
+
+
 @app.post("/predict", response_model=PredictionResponse)
 def predict_enquiry(enquiry: EnquiryRequest):
-
     try:
-
-        # Convert request into dictionary
         enquiry_data = enquiry.model_dump()
-
-        # Generate prediction using scoring engine
         result = score_enquiry(enquiry_data)
-
         return result
 
     except ValueError as error:
-
-        raise HTTPException(
-            status_code=400,
-            detail=str(error)
-        )
+        logger.warning("Enquiry validation error: %s", error)
+        raise HTTPException(status_code=400, detail=str(error))
 
     except Exception:
-
+        logger.exception("Unhandled error while processing enquiry")
         raise HTTPException(
             status_code=500,
             detail="An internal error occurred while processing the enquiry."
         )
+

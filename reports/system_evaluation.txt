@@ -11,21 +11,21 @@ Evaluation dataset:
 
 Model:
 - Name: Random Forest
-- Decision threshold: 0.41
+- Decision threshold: 0.50
 
 20-CASE EVALUATION RESULTS
 --------------------------
 Accuracy:  0.9000 (90.00%)
-Precision: 0.8182 (81.82%)
-Recall:    1.0000 (100.00%)
-F1 Score:  0.9000 (90.00%)
+Precision: 0.8889 (88.89%)
+Recall:    0.8889 (88.89%)
+F1 Score:  0.8889 (88.89%)
 
 Confusion Matrix:
 Rows = Actual (Not Joined, Joined)
 Columns = Predicted (Not Joined, Joined)
 
-[[9 2]
- [0 9]]
+[[10  1]
+ [ 1  8]]
 
 CASE RESULTS
 ------------
@@ -62,21 +62,3 @@ Real-world evaluation should also check:
 - Prediction reliability and possible bias.
 
 Predictions should support staff decisions, not replace human judgement.
-
-API INPUT VALIDATION TESTS
-==========================
-
-The following API validation tests were performed using
-FastAPI Swagger UI.
-
-1. Missing required field (course): HTTP 422 - Passed
-2. Invalid course: HTTP 400 - Passed
-3. Zero response time: HTTP 422 - Passed
-4. Negative follow-ups: HTTP 422 - Passed
-5. Invalid source: HTTP 400 - Passed
-
-All five validation tests returned the expected status codes.
-
-Conclusion:
-The API correctly handles missing fields, invalid categories
-and invalid numeric inputs.

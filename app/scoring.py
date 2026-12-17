@@ -1,7 +1,11 @@
 
-import joblib
-import pandas as pd
+from math import factorial
+import math
 from pathlib import Path
+
+import joblib
+import numpy as np
+import pandas as pd
 
 
 # Project paths
@@ -10,39 +14,120 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 MODEL_PATH = BASE_DIR / "models" / "lead_scoring_model.pkl"
 DATASET_PATH = BASE_DIR / "data" / "enquiries.csv"
 
+# Minimum absolute Shapley probability shift (0.5 percentage points)
+# required before reporting a feature as a reliable explanation.
+MIN_RELIABLE_EFFECT = 0.005
 
-# Load trained model
+DEFAULT_VALID_VALUES = {
+    "course": [
+        "AI",
+        "Data Science",
+        "Full Stack",
+        "Machine Learning",
+        "Python",
+        "Web Development"
+    ],
+    "source": ["Instagram", "Referral", "Walk-in"],
+    "location": ["Mumbai", "Nashik", "Navi Mumbai", "Other", "Pune", "Thane"],
+    "response_time_minutes": {"min": 5, "max": 600},
+    "follow_ups": {"min": 0, "max": 8}
+}
+
+
+# Load trained model bundle
 bundle = joblib.load(MODEL_PATH)
 
 model = bundle["model"]
-threshold = bundle["threshold"]
-features = bundle["features"]
+threshold = float(bundle["threshold"])
+features = list(bundle["features"])
 
-# Load synthetic dataset
-df = pd.read_csv(DATASET_PATH)
+# Ensure single-threaded inference to avoid per-request joblib thread-pool overhead
+_preprocessor = model.named_steps["preprocessor"]
+_classifier = model.named_steps["classifier"]
+if hasattr(_classifier, "n_jobs"):
+    _classifier.n_jobs = 1
+
+_joined_index = list(_classifier.classes_).index(1)
 
 
-# Establish typical values and valid categories
-baseline = {}
-valid_values = {}
+def _load_valid_values():
+    """Return allowed feature categories and numeric bounds."""
+    if "valid_values" in bundle:
+        return bundle["valid_values"]
+    if DATASET_PATH.exists():
+        df_fallback = pd.read_csv(DATASET_PATH)
+        loaded = {}
+        for feature in features:
+            if pd.api.types.is_numeric_dtype(df_fallback[feature]):
+                loaded[feature] = {
+                    "min": int(df_fallback[feature].min()),
+                    "max": int(df_fallback[feature].max())
+                }
+            else:
+                loaded[feature] = sorted(df_fallback[feature].unique().tolist())
+        return loaded
+    return DEFAULT_VALID_VALUES
 
-for feature in features:
 
-    if pd.api.types.is_numeric_dtype(df[feature]):
-        baseline[feature] = float(df[feature].median())
+def _load_background_dataframe():
+    """Return training-only background sample for Interventional Shapley."""
+    if "background_data" in bundle:
+        return bundle["background_data"][features].copy()
+    if DATASET_PATH.exists():
+        df_fallback = pd.read_csv(DATASET_PATH)
+        return df_fallback[features].sample(n=40, random_state=42).reset_index(drop=True)
+    raise RuntimeError(
+        "Model bundle does not contain background_data and dataset file was not found."
+    )
 
-        valid_values[feature] = {
-            "min": float(df[feature].min()),
-            "max": float(df[feature].max())
-        }
 
-    else:
-        baseline[feature] = df[feature].mode()[0]
-        valid_values[feature] = df[feature].unique().tolist()
+valid_values = _load_valid_values()
+_background_df = _load_background_dataframe()
+
+# Precompute Shapley artifacts once at startup for low-latency scoring
+_output_names = list(_preprocessor.get_feature_names_out())
+_feature_col_groups = [
+    [
+        idx for idx, name in enumerate(_output_names)
+        if (
+            name == f"numeric__{feature}"
+            if feature in ("response_time_minutes", "follow_ups")
+            else name.startswith(f"categorical__{feature}_")
+        )
+    ]
+    for feature in features
+]
+
+_num_features = len(features)
+_shap_weights = [
+    factorial(size) * factorial(_num_features - size - 1) / factorial(_num_features)
+    for size in range(_num_features)
+]
+_coalition_masks = list(range(1, (1 << _num_features) - 1))
+
+_bg_transformed = _preprocessor.transform(_background_df)
+if hasattr(_bg_transformed, "toarray"):
+    _bg_transformed = _bg_transformed.toarray()
+_background_matrix = np.asarray(_bg_transformed, dtype=np.float32)
+_background_size = len(_background_matrix)
+_background_mean_prob = float(
+    _classifier.predict_proba(_background_matrix)[:, _joined_index].mean()
+)
+_base_coalition_batch = np.tile(_background_matrix, (len(_coalition_masks), 1))
+
+# Keep baseline dictionary exposed for backward compatibility / diagnostics
+baseline = {
+    feature: (
+        float(_background_df[feature].median())
+        if feature in ("response_time_minutes", "follow_ups")
+        else str(_background_df[feature].mode()[0])
+    )
+    for feature in features
+}
 
 
 def validate_enquiry(enquiry):
-    """Validate all required enquiry fields."""
+    """Validate all required enquiry fields and training-domain bounds."""
 
     missing = [
         feature for feature in features
@@ -64,26 +149,31 @@ def validate_enquiry(enquiry):
         if isinstance(value, str) and not value.strip():
             raise ValueError(f"{feature} cannot be empty.")
 
-        if feature in ["response_time_minutes", "follow_ups"]:
+        if feature in ("response_time_minutes", "follow_ups"):
 
             if isinstance(value, bool) or not isinstance(value, (int, float)):
                 raise ValueError(
-                    f"{feature} must be a number."
+                    f"{feature} must be an integer."
                 )
 
-            if not float(value).is_integer():
+            float_val = float(value)
+            if not math.isfinite(float_val) or not float_val.is_integer():
                 raise ValueError(
                     f"{feature} must be a whole number."
                 )
 
-            if feature == "response_time_minutes" and value <= 0:
+            int_val = int(float_val)
+            bounds = valid_values[feature]
+            min_val, max_val = int(bounds["min"]), int(bounds["max"])
+
+            if feature == "response_time_minutes" and not (min_val <= int_val <= max_val):
                 raise ValueError(
-                    "Response time must be greater than zero."
+                    f"Response time must be between {min_val} and {max_val} minutes."
                 )
 
-            if feature == "follow_ups" and value < 0:
+            if feature == "follow_ups" and not (min_val <= int_val <= max_val):
                 raise ValueError(
-                    "Follow-ups cannot be negative."
+                    f"Follow-ups must be between {min_val} and {max_val}."
                 )
 
         else:
@@ -110,47 +200,95 @@ def get_join_probability(data):
     return float(probabilities[joined_index])
 
 
+def _compute_shapley_effects(input_data):
+    """
+    Compute exact 5-feature Interventional Shapley attributions against the
+    training background sample in a single batched classifier call.
+    Returns (actual_probability, {feature: shapley_effect}).
+    """
+    xt = _preprocessor.transform(input_data)
+    if hasattr(xt, "toarray"):
+        xt = xt.toarray()
+    x_vec = np.asarray(xt, dtype=np.float32)[0]
+
+    batch = np.vstack([x_vec.reshape(1, -1), _base_coalition_batch.copy()])
+
+    for mask_idx, mask in enumerate(_coalition_masks):
+        start = 1 + mask_idx * _background_size
+        end = start + _background_size
+        for feat_idx in range(_num_features):
+            if (mask >> feat_idx) & 1:
+                cols = _feature_col_groups[feat_idx]
+                batch[start:end, cols] = x_vec[cols]
+
+    all_probs = _classifier.predict_proba(batch)[:, _joined_index]
+    actual_probability = float(all_probs[0])
+    coalition_probs = all_probs[1:].reshape(
+        len(_coalition_masks),
+        _background_size
+    ).mean(axis=1)
+
+    value_table = np.empty(1 << _num_features, dtype=np.float64)
+    value_table[0] = _background_mean_prob
+    value_table[(1 << _num_features) - 1] = actual_probability
+    value_table[1:(1 << _num_features) - 1] = coalition_probs
+
+    shapley_values = {}
+    for feat_idx, feature in enumerate(features):
+        phi = 0.0
+        for mask in range(1 << _num_features):
+            if not ((mask >> feat_idx) & 1):
+                weight = _shap_weights[mask.bit_count()]
+                phi += weight * (
+                    value_table[mask | (1 << feat_idx)] - value_table[mask]
+                )
+        shapley_values[feature] = float(phi)
+
+    return actual_probability, shapley_values
+
+
 def describe_feature_effect(feature, value, effect):
-    """Explain the estimated impact of an individual feature."""
+    """Explain the estimated Shapley impact of an individual feature."""
 
     direction = (
         "increased" if effect > 0 else "reduced"
     )
 
     impact = abs(effect) * 100
+    display_value = int(value) if feature in ("response_time_minutes", "follow_ups") else value
 
     descriptions = {
         "response_time_minutes": (
-            f"Response time of {value} minutes"
+            f"Response time of {display_value} minutes"
         ),
         "follow_ups": (
-            f"{value} follow-ups"
+            f"{display_value} follow-ups"
         ),
         "source": (
-            f"{value} enquiry source"
+            f"{display_value} enquiry source"
         ),
         "course": (
-            f"{value} course"
+            f"{display_value} course"
         ),
         "location": (
-            f"{value} location"
+            f"{display_value} location"
         )
     }
 
     description = descriptions.get(
         feature,
-        f"{feature}: {value}"
+        f"{feature}: {display_value}"
     )
 
     return (
         f"{description} {direction} the predicted joining "
         f"probability by approximately {impact:.1f} percentage "
-        f"points compared with its typical value."
+        f"points compared with the training baseline."
     )
 
 
 def score_enquiry(enquiry):
-    """Generate lead score, explanations, priority and next action."""
+    """Generate lead score, Shapley explanations, priority and next action."""
 
     # Validate input
     validate_enquiry(enquiry)
@@ -160,41 +298,29 @@ def score_enquiry(enquiry):
         {feature: enquiry[feature] for feature in features}
     ])
 
-    # Predict joining probability
-    actual_probability = get_join_probability(input_data)
+    # Predict joining probability and exact 5-feature Interventional Shapley effects
+    actual_probability, shapley_effects = _compute_shapley_effects(input_data)
 
     # Generate lead score
     lead_score = round(actual_probability * 100)
 
-    # Predict outcome using saved threshold
+    # Predict outcome using saved validation-selected threshold
     prediction = (
         "Joined"
         if actual_probability >= threshold
         else "Not Joined"
     )
 
-    # Compare individual features against typical values
-    feature_effects = []
-
-    for feature in features:
-
-        counterfactual = input_data.copy()
-
-        counterfactual.loc[0, feature] = baseline[feature]
-
-        comparison_probability = get_join_probability(
-            counterfactual
-        )
-
-        effect = actual_probability - comparison_probability
-
-        if abs(effect) > 0.0001:
-
-            feature_effects.append({
-                "feature": feature,
-                "value": enquiry[feature],
-                "effect": effect
-            })
+    # Filter to reliable explanations (>= 0.5 percentage points)
+    feature_effects = [
+        {
+            "feature": feature,
+            "value": enquiry[feature],
+            "effect": effect
+        }
+        for feature, effect in shapley_effects.items()
+        if abs(effect) >= MIN_RELIABLE_EFFECT
+    ]
 
     # Sort by strongest absolute effect
     feature_effects.sort(
@@ -202,7 +328,7 @@ def score_enquiry(enquiry):
         reverse=True
     )
 
-    # Select up to three measurable explanations
+    # Select up to three reliable explanations
     reasons = []
 
     for item in feature_effects[:3]:
@@ -220,17 +346,19 @@ def score_enquiry(enquiry):
             )
         })
 
-    # Add transparent fallback entries if fewer than three
-    # measurable individual impacts are available.
+    # Explicitly flag when fewer than three features had reliable individual impact
     while len(reasons) < 3:
-
+        fallback_msg = (
+            "No feature showed a reliable individual impact (>= 0.5 percentage "
+            "points) compared with the training baseline."
+            if len(reasons) == 0
+            else "No additional feature showed a reliable individual impact "
+            "(>= 0.5 percentage points) compared with the training baseline."
+        )
         reasons.append({
             "feature": None,
             "type": "unavailable",
-            "explanation": (
-                "No additional feature showed a measurable "
-                "individual impact in this comparison."
-            )
+            "explanation": fallback_msg
         })
 
     # Determine priority and next action

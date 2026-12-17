@@ -108,7 +108,7 @@ models = {
         min_samples_split=5,
         min_samples_leaf=2,
         random_state=42,
-        n_jobs=-1
+        n_jobs=1
     ),
 
     "Extra Trees": ExtraTreesClassifier(
@@ -117,7 +117,7 @@ models = {
         min_samples_split=5,
         min_samples_leaf=2,
         random_state=42,
-        n_jobs=-1
+        n_jobs=1
     )
 }
 
@@ -127,6 +127,7 @@ models = {
 
 results = []
 trained_models = {}
+thresholds = np.round(np.linspace(0.20, 0.80, 61), 2)
 
 for model_name, classifier in models.items():
 
@@ -139,14 +140,12 @@ for model_name, classifier in models.items():
 
     validation_probabilities = pipeline.predict_proba(X_val)[:, 1]
 
-    # Select threshold using validation accuracy only.
-    thresholds = np.arange(0.20, 0.81, 0.01)
-
-    best_threshold = 0.50
-    best_accuracy = -1
+    # Evaluate candidate thresholds strictly on validation data.
+    threshold_scores = []
+    legacy_best_accuracy = -1.0
+    legacy_threshold = 0.50
 
     for threshold in thresholds:
-
         validation_predictions = (
             validation_probabilities >= threshold
         ).astype(int)
@@ -155,15 +154,51 @@ for model_name, classifier in models.items():
             y_val,
             validation_predictions
         )
+        f1_val = f1_score(
+            y_val,
+            validation_predictions,
+            zero_division=0
+        )
 
-        if accuracy > best_accuracy:
-            best_accuracy = accuracy
-            best_threshold = float(threshold)
+        threshold_scores.append({
+            "threshold": float(threshold),
+            "accuracy": float(accuracy),
+            "f1": float(f1_val)
+        })
+
+        # Track the previous lowest-tied rule for audit transparency.
+        if accuracy > legacy_best_accuracy:
+            legacy_best_accuracy = float(accuracy)
+            legacy_threshold = float(threshold)
+
+    best_accuracy = max(item["accuracy"] for item in threshold_scores)
+    tied_candidates = [
+        item for item in threshold_scores
+        if np.isclose(item["accuracy"], best_accuracy)
+    ]
+
+    # Break ties on validation accuracy by choosing the threshold closest to 0.50,
+    # then highest validation F1, then larger threshold (>= 0.50 preferred).
+    chosen = min(
+        tied_candidates,
+        key=lambda item: (
+            round(abs(item["threshold"] - 0.50), 6),
+            -item["f1"],
+            -item["threshold"]
+        )
+    )
+
+    best_threshold = chosen["threshold"]
+    best_val_f1 = chosen["f1"]
+    tied_values = [item["threshold"] for item in tied_candidates]
 
     results.append({
         "model": model_name,
         "validation_accuracy": best_accuracy,
-        "threshold": best_threshold
+        "validation_f1": best_val_f1,
+        "threshold": best_threshold,
+        "previous_threshold": legacy_threshold,
+        "tied_thresholds": tied_values
     })
 
     trained_models[model_name] = pipeline
@@ -171,7 +206,9 @@ for model_name, classifier in models.items():
     print(
         f"{model_name}: "
         f"Validation Accuracy = {best_accuracy:.4f}, "
-        f"Threshold = {best_threshold:.2f}"
+        f"Threshold = {best_threshold:.2f} "
+        f"(Previous tied pick = {legacy_threshold:.2f}, "
+        f"Tied at max acc = {tied_values})"
     )
 
 # -----------------------------
@@ -181,20 +218,23 @@ for model_name, classifier in models.items():
 results_df = pd.DataFrame(results)
 
 results_df = results_df.sort_values(
-    by="validation_accuracy",
-    ascending=False
+    by=["validation_accuracy", "validation_f1"],
+    ascending=[False, False]
 )
 
-best_model_name = results_df.iloc[0]["model"]
-best_threshold = float(results_df.iloc[0]["threshold"])
+best_row = results_df.iloc[0]
+best_model_name = best_row["model"]
+best_threshold = float(best_row["threshold"])
+previous_threshold = float(best_row["previous_threshold"])
+tied_thresholds = best_row["tied_thresholds"]
 
 best_model = trained_models[best_model_name]
 
 print("\nModel comparison:")
-print(results_df.to_string(index=False))
+print(results_df[["model", "validation_accuracy", "validation_f1", "threshold", "previous_threshold"]].to_string(index=False))
 
 print("\nSelected model:", best_model_name)
-print("Selected threshold:", best_threshold)
+print(f"Selected threshold: {best_threshold:.2f} (previous: {previous_threshold:.2f})")
 
 # -----------------------------
 # 7. Final test evaluation
@@ -234,8 +274,34 @@ print("Confusion Matrix:")
 print(matrix)
 
 # -----------------------------
-# 8. Save model and threshold
+# 8. Build training-only metadata & save bundle
 # -----------------------------
+
+# Stratify background sample across (source, outcome) strictly from X_train
+# so inference/explanations never depend on validation or test data.
+bg_strata = X_train["source"].astype(str) + "_" + y_train.astype(str)
+background_sample, _, _, _ = train_test_split(
+    X_train,
+    y_train,
+    train_size=40,
+    random_state=42,
+    stratify=bg_strata
+)
+background_sample = background_sample.reset_index(drop=True)
+
+valid_values = {
+    "course": sorted(X_train["course"].unique().tolist()),
+    "source": sorted(X_train["source"].unique().tolist()),
+    "location": sorted(X_train["location"].unique().tolist()),
+    "response_time_minutes": {
+        "min": int(X_train["response_time_minutes"].min()),
+        "max": int(X_train["response_time_minutes"].max())
+    },
+    "follow_ups": {
+        "min": int(X_train["follow_ups"].min()),
+        "max": int(X_train["follow_ups"].max())
+    }
+}
 
 model_path = BASE_DIR / "models" / "lead_scoring_model.pkl"
 model_path.parent.mkdir(parents=True, exist_ok=True)
@@ -243,8 +309,15 @@ model_path.parent.mkdir(parents=True, exist_ok=True)
 joblib.dump({
     "model": best_model,
     "threshold": best_threshold,
+    "previous_threshold": previous_threshold,
+    "threshold_selection_rule": (
+        "Maximize validation accuracy; break ties by closest distance to 0.50, "
+        "then highest validation F1."
+    ),
     "model_name": best_model_name,
-    "features": list(X.columns)
+    "features": list(X.columns),
+    "background_data": background_sample,
+    "valid_values": valid_values
 }, model_path)
 
 # -----------------------------
@@ -253,6 +326,14 @@ joblib.dump({
 
 report_path = BASE_DIR / "reports" / "model_evaluation.txt"
 report_path.parent.mkdir(parents=True, exist_ok=True)
+
+comparison_cols = [
+    "model",
+    "validation_accuracy",
+    "validation_f1",
+    "threshold",
+    "previous_threshold"
+]
 
 with open(report_path, "w", encoding="utf-8") as file:
 
@@ -264,11 +345,20 @@ with open(report_path, "w", encoding="utf-8") as file:
     file.write("Target: Joined\n\n")
 
     file.write("MODEL COMPARISON\n")
-    file.write(results_df.to_string(index=False))
+    file.write(results_df[comparison_cols].to_string(index=False))
     file.write("\n\n")
 
     file.write(f"Selected model: {best_model_name}\n")
-    file.write(f"Selected threshold: {best_threshold:.2f}\n\n")
+    file.write(f"Selected threshold: {best_threshold:.2f}\n")
+    file.write(f"Previous threshold: {previous_threshold:.2f}\n")
+    file.write(
+        "Threshold selection note: Thresholds "
+        f"{[round(t, 2) for t in tied_thresholds]} tied at "
+        f"{best_row['validation_accuracy']:.4f} validation accuracy. "
+        "The previous loop kept the lowest tied value "
+        f"({previous_threshold:.2f}); tie-breaking by proximity to 0.50 "
+        f"selected {best_threshold:.2f}.\n\n"
+    )
 
     file.write("FINAL TEST RESULTS\n")
     file.write(f"Accuracy: {accuracy:.4f}\n")

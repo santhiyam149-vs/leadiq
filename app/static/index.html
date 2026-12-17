@@ -1,0 +1,852 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeadIQ | Lead Intelligence</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --yellow: #98700E;
+    --yellow-dark: #785609;
+    --yellow-light: #F5EBD0;
+    --bg: #FAF9F6;
+    --white: #FFFFFF;
+    --text: #29261E;
+    --muted: #827D70;
+    --border: #EAE5D9;
+    --green: #278451;
+    --red: #BD5550;
+    --sidebar: 245px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+
+.app { min-height: 100vh; }
+
+.sidebar {
+    width: var(--sidebar);
+    position: fixed;
+    inset: 0 auto 0 0;
+    background: var(--white);
+    border-right: 1px solid var(--border);
+    padding: 27px 18px;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 10px 35px;
+}
+
+.brand-mark {
+    width: 39px;
+    height: 39px;
+    border-radius: 11px;
+    background: var(--yellow);
+    color: white;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.brand-name { font-size: 22px; font-weight: 800; letter-spacing: -.7px; }
+.brand-caption { font-size: 10px; color: var(--muted); margin-top: 2px; }
+
+.nav-label {
+    color: #A19A8B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    padding: 0 12px;
+    margin: 8px 0 12px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    text-decoration: none;
+    color: #777164;
+    padding: 12px 13px;
+    margin-bottom: 5px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--yellow-dark);
+    background: #F8F2E4;
+}
+
+.nav-icon { width: 20px; text-align: center; font-size: 17px; }
+
+.sidebar-bottom { margin-top: auto; }
+.help-card {
+    background: #F8F5ED;
+    border: 1px solid var(--border);
+    padding: 15px;
+    border-radius: 12px;
+}
+.help-card strong { font-size: 12px; }
+.help-card p { color: var(--muted); font-size: 11px; line-height: 1.6; margin-bottom: 0; }
+
+.main {
+    margin-left: var(--sidebar);
+    padding: 30px 38px 45px;
+    max-width: 1600px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 34px;
+}
+
+.breadcrumb { color: var(--muted); font-size: 12px; }
+.top-right { display: flex; align-items: center; gap: 17px; }
+
+.api-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    background: #EAF5ED;
+    color: #28764A;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: #31975A; }
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    background: var(--yellow-light);
+    color: var(--yellow-dark);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: var(--yellow);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+h1 { font-size: 29px; margin: 0; letter-spacing: -1px; }
+.subtitle { color: var(--muted); font-size: 13px; margin-top: 8px; }
+
+.date-label { color: var(--muted); font-size: 11px; }
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+    margin-bottom: 24px;
+}
+
+.stat-card, .panel {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.stat-card { padding: 20px; }
+.stat-top { display: flex; justify-content: space-between; align-items: center; }
+.stat-label { font-size: 12px; color: var(--muted); font-weight: 600; }
+.stat-icon {
+    width: 35px;
+    height: 35px;
+    background: #F8F2E4;
+    color: var(--yellow);
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+}
+.stat-number { font-size: 27px; font-weight: 800; margin-top: 15px; letter-spacing: -.8px; }
+.stat-note { font-size: 10px; color: var(--muted); margin-top: 5px; }
+
+.content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr);
+    gap: 19px;
+    align-items: start;
+}
+
+.panel { padding: 23px; margin-bottom: 20px; }
+.panel-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.panel-title { font-size: 16px; font-weight: 800; margin: 0; }
+.panel-desc { font-size: 11px; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+
+.tag {
+    background: #F8F2E4;
+    color: var(--yellow-dark);
+    padding: 6px 9px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { margin-bottom: 15px; }
+label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+input, select {
+    width: 100%;
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    background: #FEFDFB;
+    border-radius: 8px;
+    outline: none;
+    color: var(--text);
+    font-size: 12px;
+}
+input:focus, select:focus { border-color: var(--yellow); box-shadow: 0 0 0 3px #98700E16; }
+
+.primary-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: var(--yellow);
+    color: white;
+    font-weight: 700;
+    font-size: 12px;
+    transition: .2s;
+}
+.primary-btn:hover { background: var(--yellow-dark); }
+.primary-btn:disabled { opacity: .6; cursor: wait; }
+
+.message { color: var(--red); font-size: 11px; margin-top: 12px; }
+
+.result-empty {
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--muted);
+}
+.empty-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    background: #F8F2E4;
+    display: grid;
+    place-items: center;
+    color: var(--yellow);
+    font-size: 25px;
+    margin-bottom: 14px;
+}
+.result-empty strong { color: var(--text); font-size: 13px; }
+.result-empty p { max-width: 230px; font-size: 11px; line-height: 1.6; }
+
+#resultContent { display: none; }
+
+.score-area {
+    background: #FBF8F0;
+    border: 1px solid #F0E7D3;
+    border-radius: 12px;
+    padding: 19px;
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    margin-bottom: 17px;
+}
+.score-circle {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    border: 6px solid #E7D7AD;
+    display: grid;
+    place-items: center;
+    background: white;
+    flex-shrink: 0;
+}
+.score-circle strong { font-size: 24px; }
+.score-circle small { font-size: 9px; color: var(--muted); display: block; text-align: center; }
+.score-info h3 { margin: 0 0 6px; font-size: 14px; }
+.score-info p { margin: 0; font-size: 11px; color: var(--muted); line-height: 1.5; }
+
+.result-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+.meta-box { border: 1px solid var(--border); padding: 12px; border-radius: 9px; }
+.meta-box small { color: var(--muted); font-size: 10px; display: block; margin-bottom: 6px; }
+.meta-box strong { font-size: 13px; }
+
+.priority {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+.priority.High { background: #E9F5EC; color: #28764A; }
+.priority.Medium { background: #FFF3D9; color: #96680B; }
+.priority.Low { background: #F0F0ED; color: #66665F; }
+
+.section-label { font-size: 11px; font-weight: 800; margin: 0 0 11px; }
+.reason-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #F0EEE8;
+    font-size: 11px;
+    line-height: 1.5;
+}
+.reason-item:last-child { border: 0; }
+.reason-icon { color: var(--yellow); font-size: 14px; }
+
+.action-box {
+    background: #F8F2E4;
+    border: 1px solid #EFE3C5;
+    padding: 13px;
+    border-radius: 9px;
+    margin-top: 14px;
+}
+.action-box small { color: var(--yellow-dark); font-weight: 700; font-size: 10px; }
+.action-box strong { display: block; font-size: 13px; margin-top: 5px; }
+
+.table-panel { margin-top: 1px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 650px; }
+th {
+    text-align: left;
+    color: #918A7D;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 12px 10px;
+    background: #FCFBF8;
+    border-bottom: 1px solid var(--border);
+}
+td { padding: 14px 10px; font-size: 11px; border-bottom: 1px solid #F0EEE8; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: #FCFAF5; }
+.score-cell { font-weight: 800; color: var(--yellow-dark); }
+.table-empty { text-align: center; color: var(--muted); padding: 25px; }
+
+.footer {
+    text-align: center;
+    color: #A29B8E;
+    font-size: 10px;
+    padding: 20px 0;
+}
+
+.mobile-menu { display: none; }
+
+@media (max-width: 1050px) {
+    .main { padding: 25px 22px; }
+    .content-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+    .sidebar { display: none; }
+    .main { margin-left: 0; padding: 20px 14px; }
+    .mobile-menu { display: inline-block; border: 0; background: none; font-size: 22px; }
+    .topbar { margin-bottom: 25px; }
+    .page-heading { align-items: flex-start; flex-direction: column; }
+    h1 { font-size: 25px; }
+    .stats { grid-template-columns: 1fr; gap: 10px; }
+    .stat-card { padding: 15px; }
+    .stat-number { font-size: 23px; margin-top: 8px; }
+    .panel { padding: 17px; }
+    .form-grid { grid-template-columns: 1fr; gap: 0; }
+    .api-status { font-size: 10px; }
+    .score-area { gap: 12px; padding: 13px; }
+    .score-circle { width: 75px; height: 75px; }
+}
+
+
+/* Full mustard-yellow sidebar */
+.sidebar {
+    background: #98700E;
+    border-right: 1px solid #785609;
+}
+
+/* Logo */
+.brand-mark {
+    background: #FFFFFF;
+    color: #98700E;
+}
+
+.brand-name {
+    color: #FFFFFF;
+}
+
+.brand-caption {
+    color: #F5EBD0;
+}
+
+/* Sidebar section labels */
+.nav-label {
+    color: #F0DFAF;
+}
+
+/* Navigation links */
+.nav-link {
+    color: #FFF9E9;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #785609;
+    color: #FFFFFF;
+}
+
+/* Version text */
+.sidebar-bottom > p {
+    color: #F0DFAF !important;
+}
+
+/* Mustard-yellow dashboard statistic cards */
+.stat-card {
+    background: #98700E;
+    border: 1px solid #785609;
+    color: #FFFFFF;
+}
+
+/* Card labels and numbers */
+.stat-label,
+.stat-number,
+.stat-note {
+    color: #FFFFFF;
+}
+
+/* Statistic icons */
+.stat-icon {
+    background: #785609;
+    color: #FFFFFF;
+}
+
+</style>
+</head>
+
+<body>
+<div class="app">
+
+<aside class="sidebar">
+    <div class="brand">
+        <div class="brand-mark">L</div>
+        <div>
+            <div class="brand-name">LeadIQ</div>
+            <div class="brand-caption">LEAD INTELLIGENCE</div>
+        </div>
+    </div>
+
+    <div class="nav-label">WORKSPACE</div>
+    <a href="#dashboard" class="nav-link active"><span class="nav-icon">▦</span> Dashboard</a>
+    <a href="#scoring" class="nav-link"><span class="nav-icon">✳</span> Lead Scoring</a>
+    <a href="#enquiries" class="nav-link"><span class="nav-icon">☷</span> Enquiries</a>
+
+    <div class="nav-label" style="margin-top:30px">SYSTEM</div>
+    <a href="/docs" target="_blank" class="nav-link"><span class="nav-icon">⌘</span> API Documentation</a>
+
+    <div class="sidebar-bottom">
+        
+        <p style="font-size:10px;color:#A19A8B;padding:10px 5px 0">LeadIQ · Version 1.0</p>
+    </div>
+</aside>
+
+<main class="main" id="dashboard">
+
+    <div class="topbar">
+        <div class="breadcrumb">Workspace / Dashboard</div>
+        <div class="top-right">
+            
+            <div class="avatar">LQ</div>
+        </div>
+    </div>
+
+    <div class="page-heading">
+        <div>
+            <div class="eyebrow">LEAD INTELLIGENCE OVERVIEW</div>
+            <h1>Dashboard</h1>
+            <div class="subtitle">Monitor enquiries and identify promising student leads.</div>
+        </div>
+        <div class="date-label">AI-powered lead scoring</div>
+    </div>
+
+    <section class="stats">
+        <div class="stat-card">
+            <div class="stat-top">
+                <span class="stat-label">Total Enquiries in Dataset</span>
+                <span class="stat-icon">♙</span>
+            </div>
+            <div class="stat-number">2,000</div>
+            <div class="stat-note">Synthetic coaching enquiry records</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-top">
+                <span class="stat-label">Model Scoring</span>
+                <span class="stat-icon">◎</span>
+            </div>
+            <div class="stat-number">0–100</div>
+            <div class="stat-note">Predicted joining score per enquiry</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-top">
+                <span class="stat-label">Priority Categories</span>
+                <span class="stat-icon">⚑</span>
+            </div>
+            <div class="stat-number">03</div>
+            <div class="stat-note">High · Medium · Low</div>
+        </div>
+    </section>
+
+    <section class="content-grid">
+
+        <div class="panel" id="scoring">
+            <div class="panel-heading">
+                <div>
+                    <h2 class="panel-title">Score a New Enquiry</h2>
+                    <div class="panel-desc">Enter student enquiry details to generate an AI prediction.</div>
+                </div>
+                <span class="tag">ML MODEL</span>
+            </div>
+
+            <form id="enquiryForm">
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="course">Course Interested In</label>
+                        <select id="course" required>
+                            <option>Data Science</option>
+                            <option>Python</option>
+                            <option>Web Development</option>
+                            <option>Full Stack</option>
+                            <option>AI</option>
+                            <option>Machine Learning</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="source">Enquiry Source</label>
+                        <select id="source" required>
+                            <option>Instagram</option>
+                            <option>Walk-in</option>
+                            <option>Referral</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="location">Location</label>
+                        <select id="location" required>
+                            <option>Mumbai</option>
+                            <option>Navi Mumbai</option>
+                            <option>Thane</option>
+                            <option>Pune</option>
+                            <option>Nashik</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="responseTime">Response Time (minutes)</label>
+                        <input id="responseTime" type="number" min="5" max="600" step="1" placeholder="e.g. 30" value="30" required>
+                    </div>
+                    <div class="field">
+                        <label for="followUps">Number of Follow-ups</label>
+                        <input id="followUps" type="number" min="0" max="8" step="1" placeholder="e.g. 2" value="2" required>
+                    </div>
+                </div>
+
+                <button class="primary-btn" id="scoreButton" type="submit">✦ &nbsp; Generate Lead Score</button>
+                <div class="message" id="message" role="alert"></div>
+            </form>
+        </div>
+
+        <div class="panel">
+            <div class="panel-heading">
+                <div>
+                    <h2 class="panel-title">Prediction Insights</h2>
+                    <div class="panel-desc">Model output and recommended next action.</div>
+                </div>
+                <span class="tag">LIVE RESULT</span>
+            </div>
+
+            <div class="result-empty" id="emptyState">
+                <div class="empty-icon">◎</div>
+                <strong>Waiting for an enquiry</strong>
+                <p>Submit the enquiry form to see its joining probability, priority and prediction reasons.</p>
+            </div>
+
+            <div id="resultContent">
+                <div class="score-area">
+                    <div class="score-circle">
+                        <div>
+                            <strong id="score">--</strong>
+                            <small>/ 100</small>
+                        </div>
+                    </div>
+                    <div class="score-info">
+                        <h3 id="prediction">Prediction</h3>
+                        <p id="probability">Joining probability: --</p>
+                        <div style="margin-top:9px"><span id="priority" class="priority">Priority</span></div>
+                    </div>
+                </div>
+
+                <div class="result-meta">
+                    <div class="meta-box">
+                        <small>Model prediction</small>
+                        <strong id="predictionLabel">--</strong>
+                    </div>
+                    <div class="meta-box">
+                        <small>Lead priority</small>
+                        <strong id="priorityLabel">--</strong>
+                    </div>
+                </div>
+
+                <h3 class="section-label">Top contributing reasons</h3>
+                <div id="reasons"></div>
+
+                <div class="action-box">
+                    <small>✦ RECOMMENDED NEXT ACTION</small>
+                    <strong id="nextAction">--</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="panel table-panel" id="enquiries">
+        <div class="panel-heading">
+            <div>
+                <h2 class="panel-title">Sample Enquiries</h2>
+                <div class="panel-desc">Demonstration enquiries scored by the model and sorted by lead score.</div>
+            </div>
+            <span class="tag">SORTED BY SCORE</span>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>COURSE</th>
+                        <th>SOURCE</th>
+                        <th>LOCATION</th>
+                        <th>RESPONSE TIME</th>
+                        <th>FOLLOW-UPS</th>
+                        <th>SCORE</th>
+                        <th>PRIORITY</th>
+                        <th>NEXT ACTION</th>
+                    </tr>
+                </thead>
+                <tbody id="sampleRows">
+                    <tr><td colspan="8" class="table-empty">Loading sample predictions...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <div class="footer">LeadIQ · AI-powered coaching enquiry lead scoring · Built with FastAPI and Scikit-learn</div>
+</main>
+</div>
+
+<script>
+const form = document.getElementById("enquiryForm");
+const message = document.getElementById("message");
+
+function showError(text) {
+    message.textContent = text;
+}
+
+function makeCell(text, className = "") {
+    const cell = document.createElement("td");
+    cell.textContent = text;
+    if (className) cell.className = className;
+    return cell;
+}
+
+form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const button = document.getElementById("scoreButton");
+    button.disabled = true;
+    button.textContent = "Processing enquiry...";
+    message.textContent = "";
+
+    const enquiry = {
+        course: document.getElementById("course").value,
+        source: document.getElementById("source").value,
+        location: document.getElementById("location").value,
+        response_time_minutes: Number(document.getElementById("responseTime").value),
+        follow_ups: Number(document.getElementById("followUps").value)
+    };
+
+    try {
+        const response = await fetch("/predict", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(enquiry)
+        });
+
+        let data = null;
+        try {
+            data = await response.json();
+        } catch {
+            data = null;
+        }
+        if (!response.ok) {
+            let errorMessage = "Unable to generate prediction.";
+            if (data && typeof data.detail === "string") {
+                errorMessage = data.detail;
+            } else if (data && Array.isArray(data.detail)) {
+                errorMessage = data.detail
+                    .map(err => {
+                        const field = Array.isArray(err.loc)
+                            ? err.loc.filter(part => part !== "body").join(".")
+                            : "";
+                        return field ? field + ": " + err.msg : err.msg;
+                    })
+                    .join(" | ");
+            }
+            throw new Error(errorMessage);
+        }
+
+        document.getElementById("emptyState").style.display = "none";
+        document.getElementById("resultContent").style.display = "block";
+
+        document.getElementById("score").textContent = data.lead_score;
+        document.getElementById("prediction").textContent = data.prediction;
+        document.getElementById("probability").textContent =
+            "Joining probability: " + (data.joining_probability * 100).toFixed(1) + "%";
+        document.getElementById("priority").textContent = data.priority + " Priority";
+        document.getElementById("priority").className = "priority " + data.priority;
+        document.getElementById("predictionLabel").textContent = data.prediction;
+        document.getElementById("priorityLabel").textContent = data.priority;
+        document.getElementById("nextAction").textContent = data.next_action;
+
+        const reasons = document.getElementById("reasons");
+        reasons.replaceChildren();
+
+        data.reasons.forEach(reason => {
+            const item = document.createElement("div");
+            item.className = "reason-item";
+
+            const icon = document.createElement("span");
+            icon.className = "reason-icon";
+            icon.textContent = reason.type === "positive" ? "↗" :
+                reason.type === "negative" ? "↘" : "•";
+
+            const text = document.createElement("span");
+            text.textContent = reason.explanation;
+
+            item.append(icon, text);
+            reasons.appendChild(item);
+        });
+
+        document.getElementById("resultContent").scrollIntoView({
+            behavior: "smooth", block: "nearest"
+        });
+
+    } catch (error) {
+        showError(error.message);
+    } finally {
+        button.disabled = false;
+        button.innerHTML = "✦ &nbsp; Generate Lead Score";
+    }
+});
+
+async function loadSamples() {
+    const samples = [
+        { course: "Data Science", source: "Referral", location: "Mumbai", response_time_minutes: 20, follow_ups: 4 },
+        { course: "Python", source: "Instagram", location: "Thane", response_time_minutes: 180, follow_ups: 1 },
+        { course: "AI", source: "Walk-in", location: "Navi Mumbai", response_time_minutes: 45, follow_ups: 3 },
+        { course: "Machine Learning", source: "Walk-in", location: "Pune", response_time_minutes: 240, follow_ups: 3 },
+        { course: "Web Development", source: "Instagram", location: "Pune", response_time_minutes: 600, follow_ups: 0 },
+        { course: "Machine Learning", source: "Referral", location: "Nashik", response_time_minutes: 60, follow_ups: 2 }
+    ];
+
+    const tbody = document.getElementById("sampleRows");
+
+    try {
+        const results = await Promise.all(samples.map(async enquiry => {
+            const response = await fetch("/predict", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(enquiry)
+            });
+            if (!response.ok) throw new Error("Sample prediction failed.");
+            return { enquiry, result: await response.json() };
+        }));
+
+        results.sort((a, b) => b.result.lead_score - a.result.lead_score);
+        tbody.replaceChildren();
+
+        results.forEach(item => {
+            const row = document.createElement("tr");
+            const priorityCell = document.createElement("td");
+            const priorityBadge = document.createElement("span");
+            priorityBadge.className = "priority " + item.result.priority;
+            priorityBadge.textContent = item.result.priority;
+            priorityCell.appendChild(priorityBadge);
+
+            row.append(
+                makeCell(item.enquiry.course),
+                makeCell(item.enquiry.source),
+                makeCell(item.enquiry.location),
+                makeCell(item.enquiry.response_time_minutes + " min"),
+                makeCell(String(item.enquiry.follow_ups)),
+                makeCell(item.result.lead_score + "/100", "score-cell"),
+                priorityCell,
+                makeCell(item.result.next_action)
+            );
+            tbody.appendChild(row);
+        });
+    } catch (error) {
+        tbody.replaceChildren();
+        const row = document.createElement("tr");
+        const cell = makeCell("Unable to load sample predictions. Check that the API is running.");
+        cell.colSpan = 8;
+        cell.className = "table-empty";
+        row.appendChild(cell);
+        tbody.appendChild(row);
+    }
+}
+
+loadSamples();
+</script>
+</body>
+</html>
