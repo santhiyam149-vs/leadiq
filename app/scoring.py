@@ -30,6 +30,7 @@ for feature in features:
 
     if pd.api.types.is_numeric_dtype(df[feature]):
         baseline[feature] = float(df[feature].median())
+
         valid_values[feature] = {
             "min": float(df[feature].min()),
             "max": float(df[feature].max())
@@ -149,7 +150,7 @@ def describe_feature_effect(feature, value, effect):
 
 
 def score_enquiry(enquiry):
-    """Generate lead score, prediction and three explanation entries."""
+    """Generate lead score, explanations, priority and next action."""
 
     # Validate input
     validate_enquiry(enquiry)
@@ -232,18 +233,25 @@ def score_enquiry(enquiry):
             )
         })
 
-    # Determine priority
+    # Determine priority and next action
     if lead_score >= 70:
         priority = "High"
+        next_action = "Call today"
+
     elif lead_score >= 40:
         priority = "Medium"
+        next_action = "Send fee details"
+
     else:
         priority = "Low"
+        next_action = "Follow up in 3 days"
 
+    # Return complete prediction result
     return {
         "lead_score": lead_score,
         "joining_probability": round(actual_probability, 4),
         "prediction": prediction,
         "priority": priority,
-        "reasons": reasons
+        "reasons": reasons,
+        "next_action": next_action
     }
